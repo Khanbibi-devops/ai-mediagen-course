@@ -1,0 +1,13 @@
+# Secrets: never commit tokens or keys
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Large generated media (commit only selected examples)
+outputs/
