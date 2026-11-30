@@ -1,0 +1,99 @@
+{
+  "model": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "model_revision": "ac0da2ff55fbe434795be0dce883042e4d49e2fc",
+  "mode": "endpoint",
+  "gpu": "L40S",
+  "preemptible": true,
+  "region": "eu-north1",
+  "seed": 7,
+  "style": "soft pastel cartoon style, children's book illustration, warm light",
+  "price_per_hour": 0.7492,
+  "startup_s": 120.0,
+  "ready_s": 0.6,
+  "latency_s": [
+    6.162,
+    2.307,
+    2.299,
+    2.219,
+    2.334,
+    2.323,
+    2.343,
+    2.33,
+    2.346,
+    2.326
+  ],
+  "median_latency_s": 2.3280000000000003,
+  "cost": {
+    "marginal_compute_usd": 0.00048448266666666675,
+    "fixed_run_usd": 0.025104957617503268,
+    "projected_compute_usd_per_asset": {
+      "1": 0.025589440284169936,
+      "10": 0.0029949784284169934,
+      "100": 0.0007355322428416994,
+      "1000": 0.00050958762428417
+    },
+    "breakeven_assets": null
+  },
+  "assets": [
+    {
+      "file": "01-panda-bamboo.png",
+      "bytes": 441124,
+      "sha256": "7320713837baeb0bfda2248874f1b0041f72e1d5b97f6beecd481b49067fa743",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack, eating bamboo in a green bamboo forest, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "02-fox-book.png",
+      "bytes": 349550,
+      "sha256": "5719c7c6ab1cb3baea49d2c96b6a2ec8d892f5fc3cbd876b9b8f873489402df9",
+      "prompt": "a small orange fox cub with round glasses, reading a big book under a tree, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "03-bunny-meadow.png",
+      "bytes": 330866,
+      "sha256": "c3e9fa8e4169a7c82d429a1ea85dff27120951db9383e347f73e3229daf62d69",
+      "prompt": "a white bunny with pink ears and a blue bow, jumping happily in a flower meadow, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "04-turtle-sunset.png",
+      "bytes": 272810,
+      "sha256": "267f59130227e2fac700365aecb8723d99117c7cabb19165bc552272515a2a3d",
+      "prompt": "a small green turtle wearing a little cap, watching the sunset on a hill, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "05-panda-fox-snowman.png",
+      "bytes": 413559,
+      "sha256": "6890f03c36feb55cf956c4e47f0dfb25e4877d8e188bbebb0bea868b45c07412",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack and a small orange fox cub with round glasses, building a snowman together, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "06-panda-bunny-rain.png",
+      "bytes": 445853,
+      "sha256": "bc008dc0168b3dd9bc5e03713dee199748530a80534a0a5aef47a8a432129b51",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack and a white bunny with pink ears and a blue bow, jumping in puddles in the rain, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "07-panda-turtle-tea.png",
+      "bytes": 412718,
+      "sha256": "d5e3d4c654ba57789158e724fe5686946eb734e2f7f4cda9de315b5d1e2f79fa",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack and a small green turtle wearing a little cap, drinking tea at a tiny table, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "08-team-picnic.png",
+      "bytes": 446840,
+      "sha256": "5e2e4a1c33d2fee0e8acbf3a54be76be65ff7fd48591adca719a12be9aa89c66",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack, a small orange fox cub with round glasses, a white bunny with pink ears and a blue bow and a small green turtle wearing a little cap, having a picnic in a meadow, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "09-team-stars.png",
+      "bytes": 337282,
+      "sha256": "137a91e59a98783e97ac6ef7e4a93733e791a95172086d5201a21fb2d4a1750f",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack, a small orange fox cub with round glasses, a white bunny with pink ears and a blue bow and a small green turtle wearing a little cap, watching the stars at night, soft pastel cartoon style, children's book illustration, warm light"
+    },
+    {
+      "file": "10-team-birthday.png",
+      "bytes": 390872,
+      "sha256": "009cb6488f0ad2bccf6d1891134c32103d4cb3ffcb9e5e96ab091abce9236545",
+      "prompt": "a cute chubby baby panda with big round black eye patches, a small red knitted scarf and a tiny yellow backpack, a small orange fox cub with round glasses, a white bunny with pink ears and a blue bow and a small green turtle wearing a little cap, at a birthday party with a cake, soft pastel cartoon style, children's book illustration, warm light"
+    }
+  ]
+}
