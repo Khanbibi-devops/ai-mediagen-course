@@ -11,3 +11,6 @@ __pycache__/
 
 # Large generated media (commit only selected examples)
 outputs/
+
+# HW2 run outputs
+out/
