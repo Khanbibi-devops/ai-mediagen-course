@@ -1,0 +1,124 @@
+Nebius CLI profile: default
+Jobs project: project-e00tnjhnpr00vczyws7neb
+Bucket access verified: hw3-khanbibi-panda (eu-north1)
+Storage profile: nebius-hw3
+Storage credential source: shared-credentials-file
+Subnet: project default
+nebius ai job create --parent-id project-e00tnjhnpr00vczyws7neb --name hw3-panda-200-g01 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/pause_worker.py /inputs/kids.csv /data/runs/03-batch-media-generation-at-scale/hw3-panda-200/g01 5 50' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file 'C:\projects\production-ai-agents-for-media-generation\03-batch-media-generation-at-scale\code\runs\project-e00tnjhnpr00vczyws7neb\hw3-khanbibi-panda\hw3-panda-200\g01.csv:/inputs/kids.csv' --volume storagebucket-e0015114713546600849010:/data:rw --inject-file 'C:\projects\production-ai-agents-for-media-generation\03-batch-media-generation-at-scale\code\pause_worker.py:/app/pause_worker.py' --async --format json
+16:37:57 submitted g01 aijob-e00k71z4wdxy56dtkj
+nebius ai job create --parent-id project-e00tnjhnpr00vczyws7neb --name hw3-panda-200-g02 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 50 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-panda-200/g02 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file 'C:\projects\production-ai-agents-for-media-generation\03-batch-media-generation-at-scale\code\runs\project-e00tnjhnpr00vczyws7neb\hw3-khanbibi-panda\hw3-panda-200\g02.csv:/inputs/kids.csv' --volume storagebucket-e0015114713546600849010:/data:rw --async --format json
+16:38:07 submitted g02 aijob-e00agknwg5dfsempks
+PROVISIONING · 0 pictures in the bucket
+STARTING · 0 pictures in the bucket
+IMAGE_PULLING · 0 pictures in the bucket
+RUNNING · 0 pictures in the bucket
+RUNNING · 5 pictures in the bucket
+16:44:54 g01 reached checkpoint, cancelling
+nebius ai job cancel aijob-e00k71z4wdxy56dtkj --async
+g01  aijob-e00k71z4wdxy56dtkj  CANCELLING
+g01  aijob-e00k71z4wdxy56dtkj  CANCELLED
+16:46:20 complete before interruption: ['k01', 'k02', 'k03', 'k04', 'k05']
+nebius ai job create --parent-id project-e00tnjhnpr00vczyws7neb --name hw3-panda-200-g01-resume --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 45 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file 'C:\projects\production-ai-agents-for-media-generation\03-batch-media-generation-at-scale\code\runs\project-e00tnjhnpr00vczyws7neb\hw3-khanbibi-panda\hw3-panda-200\g01-resume.csv:/inputs/kids.csv' --volume storagebucket-e0015114713546600849010:/data:rw --async --format json
+16:46:29 submitted g01-resume with 45 orders aijob-e00p6wgkq5q5xp18r6
+16:46:30 g02 COMPLETED
+nebius ai job create --parent-id project-e00tnjhnpr00vczyws7neb --name hw3-panda-200-g03 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 50 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file 'C:\projects\production-ai-agents-for-media-generation\03-batch-media-generation-at-scale\code\runs\project-e00tnjhnpr00vczyws7neb\hw3-khanbibi-panda\hw3-panda-200\g03.csv:/inputs/kids.csv' --volume storagebucket-e0015114713546600849010:/data:rw --async --format json
+16:46:39 submitted g03 aijob-e00mj7jd89kfjcfnpn
+16:53:49 g01-resume COMPLETED
+nebius ai job create --parent-id project-e00tnjhnpr00vczyws7neb --name hw3-panda-200-g04 --image docker.io/mnrozhkov/santa-worker:v0.1.0 --container-command python --args '/app/batch_inference.py --kids /inputs/kids.csv --n 50 --step text --step illustration --out /data/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04 --region eu-north1 --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --billing preemptible' --platform gpu-h100-sxm --preset 1gpu-16vcpu-200gb --preemptible --follows-spot-price --disk-size 100Gi --timeout 1h --restart-policy never --inject-file 'C:\projects\production-ai-agents-for-media-generation\03-batch-media-generation-at-scale\code\runs\project-e00tnjhnpr00vczyws7neb\hw3-khanbibi-panda\hw3-panda-200\g04.csv:/inputs/kids.csv' --volume storagebucket-e0015114713546600849010:/data:rw --async --format json
+16:53:59 submitted g04 aijob-e00rp6yf03mca01952
+16:54:23 g03 COMPLETED
+17:01:08 g04 COMPLETED
+17:01:15 drawn on resume: 45 redrawn: [] originals unchanged: True
+17:01:15 reviewing 200 pictures
+                 pydantic-ai v2.71.0 • Python 3.13.18
+
+      / \        agent: judge • model: openai:google/gemma-3-27b-it
+     /   \         output: PromptedOutput(outputs=<class 'module2.… • tools: 0 • capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+17:01:22 review error k08 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:22 review error k05 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:22 review error k02 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:22 review error k03 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:23 review error k04 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:23 review error k06 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:23 review error k01 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:23 review error k07 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k05 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k01 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k02 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k04 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k08 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k07 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:32 review error k06 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:33 review error k03 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:42 review error k07 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:42 review error k05 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:42 review error k08 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:43 review error k03 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:43 review error k01 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:43 review error k04 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:43 review error k06 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:43 review error k02 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:52 review error k10 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:53 review error k09 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:53 review error k12 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:55 review error k13 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:55 review error k15 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:55 review error k11 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:01:55 review error k16 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:00 review error k14 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:01 review error k10 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:02 review error k09 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:02 review error k13 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:02 review error k15 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:02 review error k16 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:03 review error k11 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:03 review error k12 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:04 review error k14 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:09 review error k10 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:09 review error k13 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:10 review error k09 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:10 review error k16 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:10 review error k11 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:10 review error k12 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:10 review error k15 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:11 review error k14 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:16 review error k17 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:16 review error k18 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:17 review error k19 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:17 review error k20 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:17 review error k21 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:17 review error k24 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:17 review error k23 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:18 review error k22 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:22 review error k17 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:22 review error k18 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:24 review error k19 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:24 review error k20 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:24 review error k21 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:24 review error k24 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:24 review error k23 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:25 review error k22 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:29 review error k18 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:29 review error k17 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:30 review error k21 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:30 review error k19 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:30 review error k24 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:31 review error k20 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:31 review error k23 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:31 review error k22 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:34 review error k25 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:35 review error k26 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:36 review error k27 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:37 review error k30 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:37 review error k28 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:37 review error k31 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:37 review error k32 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:37 review error k29 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:39 review error k25 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}
+17:02:39 review error k26 status_code: 400, model_name: google/gemma-3-27b-it, body: {'type': 'BadRequestError', 'message': 'Conversation roles must alternate user/assistant/user/assistant/...', 'param': None, 'code': '400'}

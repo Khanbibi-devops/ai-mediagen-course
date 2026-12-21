@@ -1,0 +1,265 @@
+Nebius CLI profile: default
+Jobs project: project-e00tnjhnpr00vczyws7neb
+Bucket access verified: hw3-khanbibi-panda (eu-north1)
+Storage profile: nebius-hw3
+Storage credential source: shared-credentials-file
+Subnet: project default
+17:02:54 g02 COMPLETED
+17:02:55 g01-resume COMPLETED
+17:02:55 g03 COMPLETED
+17:02:56 g04 COMPLETED
+17:03:01 drawn on resume: 45 redrawn: [] originals unchanged: True
+17:03:01 reviewing 200 pictures
+C:\projects\ai-mediagen-course\hw3\gemma_fix.py:38: PydanticAIDeprecationWarning: `httpx.AsyncClient` support for OpenAI-compatible providers is deprecated and will be removed in v3; use `httpx2.AsyncClient` instead.
+  provider=OpenAIProvider(
+                 pydantic-ai v2.71.0 • Python 3.13.18
+
+      / \        agent: judge • model: openai:google/gemma-3-27b-it
+     /   \         output: PromptedOutput(outputs=<class 'module2.… • tools: 0 • capabilities: 0
+   /___.___\
+  /    |    \    observability: off — see every model and tool call live, with cost
+/      |      \    set it up free with Pydantic Logfire: uvx logfire-cli wizard --task pydantic-ai
+`---.._|_..---'    or use any OpenTelemetry backend: https://pydantic.dev/docs/ai/logfire/#otel
+
+                 goes away once observability is on — or PYDANTIC_AI_NO_BANNER=1
+17:09:10 review error k145 AWSHTTPSConnectionPool(host='storage.eu-north1.nebius.cloud', port=443): Read timed out.
+17:11:29 review error k145 AWSHTTPSConnectionPool(host='storage.eu-north1.nebius.cloud', port=443): Read timed out.
+17:11:36 review error k147 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k147/illustration.png"
+17:11:42 review error k148 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k148/illustration.png"
+17:11:52 review error k149 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k149/illustration.png"
+17:12:05 review error k150 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k150/illustration.png"
+17:12:14 review error k145 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k145/illustration.png"
+17:12:20 review error k147 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k147/illustration.png"
+17:12:30 review error k148 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k148/illustration.png"
+17:12:40 review error k149 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k149/illustration.png"
+17:12:50 review error k150 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k150/illustration.png"
+17:13:00 review error k147 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k147/illustration.png"
+17:13:08 review error k148 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k148/illustration.png"
+17:13:18 review error k149 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k149/illustration.png"
+17:13:23 review error k151 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k151/illustration.png"
+17:13:30 review error k150 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k150/illustration.png"
+17:13:32 review error k152 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k152/illustration.png"
+17:13:40 review error k153 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k153/illustration.png"
+17:13:49 review error k154 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k154/illustration.png"
+17:14:01 review error k151 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k151/illustration.png"
+17:14:06 review error k152 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k152/illustration.png"
+17:14:14 review error k155 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k155/illustration.png"
+17:14:23 review error k153 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k153/illustration.png"
+17:14:34 review error k154 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k154/illustration.png"
+17:14:39 review error k151 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k151/illustration.png"
+17:14:50 review error k152 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k152/illustration.png"
+17:15:00 review error k155 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k155/illustration.png"
+17:15:12 review error k153 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k153/illustration.png"
+17:15:26 review error k154 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k154/illustration.png"
+17:15:32 review error k155 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k155/illustration.png"
+17:15:32 review error k138 Connection error.
+17:15:32 review error k144 Connection error.
+17:15:38 review error k156 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k156/illustration.png"
+17:15:45 review error k157 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k157/illustration.png"
+17:15:52 review error k158 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k158/illustration.png"
+17:16:01 review error k159 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k159/illustration.png"
+17:16:09 review error k138 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k138/illustration.png"
+17:16:16 review error k144 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k144/illustration.png"
+17:16:22 review error k156 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k156/illustration.png"
+17:16:25 review error k160 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k160/illustration.png"
+17:16:34 review error k157 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k157/illustration.png"
+17:16:44 review error k158 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k158/illustration.png"
+17:16:47 review error k159 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k159/illustration.png"
+17:16:51 review error k138 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k138/illustration.png"
+17:16:54 review error k144 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k144/illustration.png"
+17:16:54 review error k146 Connection error.
+17:16:58 review error k156 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k156/illustration.png"
+17:17:09 review error k160 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k160/illustration.png"
+17:17:17 review error k157 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k157/illustration.png"
+17:17:19 review error k158 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k158/illustration.png"
+17:17:30 review error k159 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k159/illustration.png"
+17:17:38 review error k161 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k161/illustration.png"
+17:17:46 review error k146 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k146/illustration.png"
+17:17:55 review error k162 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k162/illustration.png"
+17:18:07 review error k163 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k163/illustration.png"
+17:18:17 review error k160 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k160/illustration.png"
+17:18:26 review error k164 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k164/illustration.png"
+17:18:37 review error k165 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k165/illustration.png"
+17:18:44 review error k161 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k161/illustration.png"
+17:18:45 review error k166 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k166/illustration.png"
+17:18:50 review error k146 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k146/illustration.png"
+17:18:57 review error k162 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k162/illustration.png"
+17:19:05 review error k163 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k163/illustration.png"
+17:19:12 review error k164 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k164/illustration.png"
+17:19:19 review error k165 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k165/illustration.png"
+17:19:22 review error k167 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k167/illustration.png"
+17:19:33 review error k161 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k161/illustration.png"
+17:19:45 review error k166 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k166/illustration.png"
+17:19:52 review error k162 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k162/illustration.png"
+17:19:59 review error k168 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k168/illustration.png"
+17:20:04 review error k163 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k163/illustration.png"
+17:20:10 review error k164 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k164/illustration.png"
+17:20:14 review error k165 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k165/illustration.png"
+17:20:26 review error k167 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k167/illustration.png"
+17:20:36 review error k166 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k166/illustration.png"
+17:20:42 review error k169 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k169/illustration.png"
+17:20:53 review error k168 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k168/illustration.png"
+17:21:02 review error k170 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k170/illustration.png"
+17:21:10 review error k171 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k171/illustration.png"
+17:21:21 review error k167 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k167/illustration.png"
+17:21:26 review error k172 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k172/illustration.png"
+17:21:36 review error k173 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k173/illustration.png"
+17:21:41 review error k169 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k169/illustration.png"
+17:21:49 review error k174 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k174/illustration.png"
+17:21:57 review error k168 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k168/illustration.png"
+17:22:07 review error k170 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k170/illustration.png"
+17:22:16 review error k171 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k171/illustration.png"
+17:22:24 review error k172 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k172/illustration.png"
+17:22:33 review error k173 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k173/illustration.png"
+17:22:41 review error k175 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k175/illustration.png"
+17:22:50 review error k169 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k169/illustration.png"
+17:23:01 review error k174 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k174/illustration.png"
+17:23:09 review error k170 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k170/illustration.png"
+17:23:16 review error k176 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k176/illustration.png"
+17:23:23 review error k171 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k171/illustration.png"
+17:23:29 review error k172 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k172/illustration.png"
+17:23:34 review error k173 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k173/illustration.png"
+17:23:43 review error k175 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k175/illustration.png"
+17:23:49 review error k174 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k174/illustration.png"
+17:23:54 review error k177 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k177/illustration.png"
+17:23:57 review error k176 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k176/illustration.png"
+17:24:00 review error k178 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k178/illustration.png"
+17:24:08 review error k179 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k179/illustration.png"
+17:24:13 review error k175 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k175/illustration.png"
+17:24:16 review error k180 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k180/illustration.png"
+17:24:24 review error k181 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k181/illustration.png"
+17:24:29 review error k177 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k177/illustration.png"
+17:24:34 review error k182 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k182/illustration.png"
+17:24:42 review error k176 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k176/illustration.png"
+17:24:51 review error k178 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k178/illustration.png"
+17:24:57 review error k179 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k179/illustration.png"
+17:25:02 review error k180 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k180/illustration.png"
+17:25:08 review error k181 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k181/illustration.png"
+17:25:14 review error k183 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k183/illustration.png"
+17:25:19 review error k177 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k177/illustration.png"
+17:25:26 review error k182 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k182/illustration.png"
+17:25:32 review error k178 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k178/illustration.png"
+17:25:41 review error k184 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k184/illustration.png"
+17:25:48 review error k179 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k179/illustration.png"
+17:25:51 review error k180 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k180/illustration.png"
+17:25:53 review error k181 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k181/illustration.png"
+17:25:57 review error k183 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k183/illustration.png"
+17:26:08 review error k182 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k182/illustration.png"
+17:26:16 review error k185 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k185/illustration.png"
+17:26:21 review error k184 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k184/illustration.png"
+17:26:28 review error k186 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k186/illustration.png"
+17:26:37 review error k183 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k183/illustration.png"
+17:26:50 review error k187 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k187/illustration.png"
+17:27:03 review error k188 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k188/illustration.png"
+17:27:14 review error k189 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k189/illustration.png"
+17:27:26 review error k185 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k185/illustration.png"
+17:27:31 review error k190 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k190/illustration.png"
+17:27:42 review error k184 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k184/illustration.png"
+17:27:47 review error k186 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k186/illustration.png"
+17:27:55 review error k187 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k187/illustration.png"
+17:28:02 review error k188 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k188/illustration.png"
+17:28:14 review error k189 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k189/illustration.png"
+17:28:18 review error k191 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k191/illustration.png"
+17:28:24 review error k185 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k185/illustration.png"
+17:28:30 review error k190 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k190/illustration.png"
+17:28:42 review error k192 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k192/illustration.png"
+17:28:48 review error k186 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k186/illustration.png"
+17:28:50 review error k187 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k187/illustration.png"
+17:29:01 review error k188 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k188/illustration.png"
+17:29:13 review error k189 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k189/illustration.png"
+17:29:15 review error k191 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k191/illustration.png"
+17:29:18 review error k193 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k193/illustration.png"
+17:29:28 review error k190 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k190/illustration.png"
+17:29:34 review error k192 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k192/illustration.png"
+17:29:42 review error k194 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k194/illustration.png"
+17:29:50 review error k195 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k195/illustration.png"
+17:30:00 review error k196 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k196/illustration.png"
+17:30:10 review error k191 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k191/illustration.png"
+17:30:22 review error k193 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k193/illustration.png"
+17:30:34 review error k197 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k197/illustration.png"
+17:30:40 review error k198 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k198/illustration.png"
+17:30:48 review error k192 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k192/illustration.png"
+17:31:00 review error k194 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k194/illustration.png"
+17:31:10 review error k195 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k195/illustration.png"
+17:31:17 review error k196 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k196/illustration.png"
+17:31:25 review error k199 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k199/illustration.png"
+17:31:33 review error k193 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k193/illustration.png"
+17:31:40 review error k197 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k197/illustration.png"
+17:31:52 review error k198 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k198/illustration.png"
+17:32:02 review error k200 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k200/illustration.png"
+17:32:07 review error k194 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k194/illustration.png"
+17:32:13 review error k195 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k195/illustration.png"
+17:34:58 review error k196 Could not connect to the endpoint URL: "https://storage.eu-north1.nebius.cloud/hw3-khanbibi-panda/runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k196/illustration.png"
+17:35:19 SUMMARY {
+  "records": 200,
+  "completed_records": 200,
+  "outcome": "completed; judge pass rate 28% below the 50% minimum",
+  "job_ids": [
+    "aijob-e00k71z4wdxy56dtkj",
+    "aijob-e00agknwg5dfsempks",
+    "aijob-e00p6wgkq5q5xp18r6",
+    "aijob-e00mj7jd89kfjcfnpn",
+    "aijob-e00rp6yf03mca01952"
+  ],
+  "peak_parallel_jobs": 2,
+  "actual_wall_min": 57.5,
+  "total_cost_usd": 0.5397,
+  "accepted_illustrations": 41,
+  "reviewed_illustrations": 146,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25",
+    "k26",
+    "k27",
+    "k28",
+    "k29",
+    "k30",
+    "k31",
+    "k32",
+    "k33",
+    "k34",
+    "k35",
+    "k36",
+    "k37",
+    "k38",
+    "k39",
+    "k40",
+    "k41",
+    "k42",
+    "k43",
+    "k44",
+    "k45",
+    "k46",
+    "k47",
+    "k48",
+    "k49",
+    "k50"
+  ],
+  "regenerated_count": 0
+}
+17:35:19 gpu_usd 0.5272 judge_usd 0.0124927 verdicts {'PASS': 41, 'RETRY': 105, 'UNPARSEABLE': 54}

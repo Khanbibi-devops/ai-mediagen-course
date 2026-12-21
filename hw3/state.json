@@ -1,0 +1,25 @@
+{
+  "jobs": {
+    "g01": "aijob-e00k71z4wdxy56dtkj",
+    "g02": "aijob-e00agknwg5dfsempks",
+    "g01-resume": "aijob-e00p6wgkq5q5xp18r6",
+    "g03": "aijob-e00mj7jd89kfjcfnpn",
+    "g04": "aijob-e00rp6yf03mca01952"
+  },
+  "t0": "2026-12-21T21:37:47.200839+00:00",
+  "before": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "before_fp": {
+    "k01": "53f26b3a108b2a375705fc39cee56acb86e8ed2ee5ab7def9a3d692618819894",
+    "k02": "ea72632af5af6a6e3b6e853cf40b80895d92ce922a0d474172cedb51ed2e56b3",
+    "k03": "f10363502a5b32fe3b5c38d70f412d7dd3b87e82cf750ab108b9f6f89b93ae72",
+    "k04": "12462d2ece1c836b09b605a0947e4024ad3ca858ae11079ffabb8c29bd79389f",
+    "k05": "bf7a9872f69eb8b6a6e2062e2f694a049bab36c9824fc4dd48ff06d624cecd77"
+  },
+  "peak": 2
+}

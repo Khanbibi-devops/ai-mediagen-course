@@ -1,0 +1,2456 @@
+{
+  "limits": {
+    "budget_usd": 3.0,
+    "deadline_min": 100,
+    "min_pass_rate": 0.5,
+    "spot_usd_per_hour": 0.85
+  },
+  "jobs": {
+    "g01": {
+      "id": "aijob-e00k71z4wdxy56dtkj",
+      "state": "CANCELLED",
+      "seconds": 505.5,
+      "usd": 0.1193
+    },
+    "g02": {
+      "id": "aijob-e00agknwg5dfsempks",
+      "state": "COMPLETED",
+      "seconds": 444.9,
+      "usd": 0.105
+    },
+    "g01-resume": {
+      "id": "aijob-e00p6wgkq5q5xp18r6",
+      "state": "COMPLETED",
+      "seconds": 424.6,
+      "usd": 0.1003
+    },
+    "g03": {
+      "id": "aijob-e00mj7jd89kfjcfnpn",
+      "state": "COMPLETED",
+      "seconds": 427.8,
+      "usd": 0.101
+    },
+    "g04": {
+      "id": "aijob-e00rp6yf03mca01952",
+      "state": "COMPLETED",
+      "seconds": 430.2,
+      "usd": 0.1016
+    }
+  },
+  "gpu_usd": 0.5272,
+  "judge_usd": 0.0125,
+  "judge_tokens": {
+    "in": 77134,
+    "out": 15931
+  },
+  "verdicts": {
+    "PASS": 41,
+    "RETRY": 105,
+    "UNPARSEABLE": 54
+  },
+  "pass_rate": 0.281,
+  "originals_unchanged_after_resume": true,
+  "reviews": [
+    {
+      "id": "k01",
+      "name": "Emma",
+      "job_id": "aijob-e00k71z4wdxy56dtkj",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01/cards/k01/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "53f26b3a108b2a375705fc39cee56acb86e8ed2ee5ab7def9a3d692618819894",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k02",
+      "name": "Lucas",
+      "job_id": "aijob-e00k71z4wdxy56dtkj",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01/cards/k02/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 525,
+      "tokens_out": 26,
+      "image_sha256": "ea72632af5af6a6e3b6e853cf40b80895d92ce922a0d474172cedb51ed2e56b3",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k03",
+      "name": "Noah",
+      "job_id": "aijob-e00k71z4wdxy56dtkj",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01/cards/k03/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 523,
+      "tokens_out": 114,
+      "image_sha256": "f10363502a5b32fe3b5c38d70f412d7dd3b87e82cf750ab108b9f6f89b93ae72",
+      "reasons": [
+        "The prompt asks for a robot *kit*, but the image shows a fully assembled robot, not a kit with parts to build.",
+        "The child appears younger than 9 years old."
+      ],
+      "fix": "Revise the prompt to specifically request a child actively *building* with a robot kit, showing individual parts and instructions. Also, specify the child's age more clearly, e.g., 'a 9-year-old child' or 'a child around 9 years old'."
+    },
+    {
+      "id": "k04",
+      "name": "Sofia",
+      "job_id": "aijob-e00k71z4wdxy56dtkj",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01/cards/k04/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "12462d2ece1c836b09b605a0947e4024ad3ca858ae11079ffabb8c29bd79389f",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k05",
+      "name": "Mika",
+      "job_id": "aijob-e00k71z4wdxy56dtkj",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01/cards/k05/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "bf7a9872f69eb8b6a6e2062e2f694a049bab36c9824fc4dd48ff06d624cecd77",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k06",
+      "name": "Aino",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k06/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 525,
+      "tokens_out": 98,
+      "image_sha256": "0ece5cfff5ad51f3f61336968e9ced3650e96ec8b5ea724f05840b654d46d3a9",
+      "reasons": [
+        "The illustration does not show a plush reindeer. It shows a child and a red fox, but the required gift is missing."
+      ],
+      "fix": "Add 'a plush reindeer' to the prompt, and emphasize the child is *playing with* the reindeer. For example: 'A happy 4-year-old child happily playing with a plush reindeer and a little red fox, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k07",
+      "name": "Oliver",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k07/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 526,
+      "tokens_out": 142,
+      "image_sha256": "a3d65ef96b1331b9bf32faf9b56dd4237cda89674fbe029dcb0118cf647a5ebb",
+      "reasons": [
+        "The child is jumping and appears to be celebrating, but is not actively *playing* with the soccer ball. The ball is being 'worn' by the bunny, not used by the child.",
+        "The prompt specifies the child should be 'happily playing' with the ball, which isn't demonstrated in the current image."
+      ],
+      "fix": "Revise the prompt to specifically request the child kicking, dribbling, or otherwise actively interacting with the soccer ball. For example: 'A happy 10-year-old child happily kicking a soccer ball, together with a fluffy white bunny, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k08",
+      "name": "Freya",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k08/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "ae95b37a97f822d27b6d8a457c735c8f866bc6b5f569809dc05f17a1ba8cfd8e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k09",
+      "name": "Leo",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k09/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "d8d85db638850f5d5c4237b20a30e8acab548665a998398b591cf117ab709d36",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k10",
+      "name": "Isla",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k10/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "bc71149c7d20eae1b9de0d5b4232528d35bec0e6be2bac9272e1f58dd77eeaa7",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k11",
+      "name": "Hugo",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k11/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "e4757f79dd72936881350538c9d2e474e7117fdb1646571aa6cff04c0d4d601b",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k12",
+      "name": "Vera",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k12/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 522,
+      "tokens_out": 26,
+      "image_sha256": "57bf58c8fb8bdb384d3d525330165e2300d96d0ef312c7ef347971c7ce55a8f7",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k13",
+      "name": "Nils",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k13/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "46c6e8a53006570350b745d55f4284ab90156385e56aa1172c00f95514ea152e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k14",
+      "name": "Astrid",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k14/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "103d671c0457e45ade9cb3c98674fc696630cbb9deb078ea38b81c7a627ea206",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k15",
+      "name": "Erik",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k15/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 125,
+      "image_sha256": "185f264ee3b06cbb90d5fa98188918263702af49b8c06131ca05d4d4a6400d8f",
+      "reasons": [
+        "The child appears much younger than 12 years old.",
+        "The colors are cool rather than warm as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state the child's age as 12 and emphasize warm color tones. For example: \"Storybook scene: Children's storybook illustration, soft watercolor, *warm* colors. A happy *12-year-old* child happily playing with a bicycle, together with a fluffy white bunny, in a starry night garden. Cute, gentle, detailed, no text.\" "
+    },
+    {
+      "id": "k16",
+      "name": "Linnea",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k16/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "334c022ca90dc85e858ba5750203df0f4f86189a5be9bb2e51e28b2732679985",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k17",
+      "name": "Oscar",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k17/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "e84c8020c20bc83e780d357441612bcaa66f969f9fb8bd8a225e201685146889",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k18",
+      "name": "Saga",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k18/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "400478d783068f728d139630c17c425e1f05721f24234c5f133cada406fe0d60",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k19",
+      "name": "Viktor",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k19/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 524,
+      "tokens_out": 26,
+      "image_sha256": "407eca4b30c935e940933559caab865cc2e8480b46d337feeb51f4b44c4d8a55",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k20",
+      "name": "Elsa",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k20/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "517216905ba521b22f7b4af19f46a8df44410a446d93368418c8f8834d5a3fc2",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k21",
+      "name": "Bjorn",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k21/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "8ca577b71e4bf0dc8316d92bbf503a9cf31f2e20c49bb11fa4a068afa2136cc3",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k22",
+      "name": "Maja",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k22/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "6fd4ce5985f85003dc5b018f31f30306cf4d200f3604a3ab34e71b16805237a7",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k23",
+      "name": "Arvid",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k23/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 523,
+      "tokens_out": 126,
+      "image_sha256": "2297b7de755e7eedbb9430408795e81bec9b25189557fdb110b84c526d23e583",
+      "reasons": [
+        "The prompt specifies *a* child, but the illustration shows two children.",
+        "The prompt specifies an 8-year-old child, but the illustration shows two children of different ages."
+      ],
+      "fix": "Revise the prompt to: \"Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 8-year-old child happily playing with a flashlight, together with a fluffy white bunny, in a flower meadow at golden hour. Cute, gentle, detailed, no text. Focus on a single child.\""
+    },
+    {
+      "id": "k24",
+      "name": "Alma",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k24/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 525,
+      "tokens_out": 145,
+      "image_sha256": "31ddcbcad812a9678a4979ceb60da7798e91ca660aa690d58c68b5344d85a540",
+      "reasons": [
+        "The prompt specifically requests the child to be *playing with* a stuffed fox, but the fox is simply present and the child is interacting with the turtle instead."
+      ],
+      "fix": "Rewrite the prompt to emphasize the interaction between the child and the fox: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 4-year-old child happily playing *with* a stuffed fox, together with a wise old turtle, in a flower meadow at golden hour. The child should be actively engaged with the fox - hugging it, pretending to talk to it, etc. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k25",
+      "name": "Will",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k25/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 520,
+      "tokens_out": 139,
+      "image_sha256": "920a5382be6f87fef60a3d66c4d1ec2adf22557acf0371f856677d2102010987",
+      "reasons": [
+        "The prompt specifies a 17-year-old child, but the illustration depicts two young children who appear much younger than 17.",
+        "The prompt states 'a child', but the illustration shows two children."
+      ],
+      "fix": "Revise the prompt to specify the age of the child more clearly and to request only one child. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 17-year-old child happily reading Books, together with a friendly giant panda, in a cozy snowy village. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k26",
+      "name": "Kara",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k26/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 169,
+      "image_sha256": "62326242f8a713d3ea751a27193e8de41eb17511fe64c929d67488b9ca8360c6",
+      "reasons": [
+        "The child is standing *with* horse toys, but is not actively *playing* with them. The prompt specifically requests the child 'happily playing' with the toys.",
+        "The child appears much younger than 18 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively playing with the horse toys, and adjust the age description to be more accurate. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy child (around 8 years old) happily playing with Horse toys, together with a little red fox, in a cozy snowy village. Cute, gentle, detailed, no text. Must show: a child actively playing with Horse toys. Must not show: lettering or logos.'"
+    },
+    {
+      "id": "k27",
+      "name": "Kate",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k27/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 537,
+      "tokens_out": 99,
+      "image_sha256": "56a0c83166f312614687dd87ff46aaf8becd418d2c9c5bceb4eaf2267701dba8",
+      "reasons": [
+        "The music player and riding boots are not visible in the illustration.",
+        "The child is only using the microphone and Lego set, not all the specified gifts."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of the music player and riding boots in the scene, and ensure the child is interacting with all four gifts (microphone, music player, riding boots, Lego set) simultaneously or in a clearly visible arrangement."
+    },
+    {
+      "id": "k28",
+      "name": "Uma",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k28/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 97,
+      "image_sha256": "8647258131bb3f8cc6fbc17a6e718704f4e37486bcfa16354492f82c2b49ba38",
+      "reasons": [
+        "The child is using a tiara and a bike, but space toys are missing.",
+        "The prompt specifies an 11-year-old child, but the child appears younger."
+      ],
+      "fix": "Revise the prompt to explicitly state 'a child playing with a tiara, a bike, and space toys' and clarify the child's age as 'an 11-year-old child'."
+    },
+    {
+      "id": "k29",
+      "name": "Adam",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k29/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 526,
+      "tokens_out": 26,
+      "image_sha256": "093bb8f769477c4b53cb45536f27aac2b5987346804621053e26087f2d0917b1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k30",
+      "name": "Leo",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k30/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 139,
+      "image_sha256": "1f19b58925fff9dfb5bf5f1b76557797bf2b6d40f35b1a0eac23fc30bab53e50",
+      "reasons": [
+        "The child is shown with a recipe book and train set, but the tackle box and superhero action figures are missing.",
+        "The child appears much younger than 18 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state all four items (recipe book, tackle box, superhero action figures, and train set) must be present and emphasize the child's age as 18. For example: 'A happy 18-year-old child happily playing with a recipe book, tackle box, Superhero action figures, and Train set, together with a little red fox, in a starry night garden.'"
+    },
+    {
+      "id": "k31",
+      "name": "Victor",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k31/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 527,
+      "tokens_out": 129,
+      "image_sha256": "c0b47dd220c54a5e4f5a16eb7a6f48c1559f307c54a42a91b890a24e4156a9c6",
+      "reasons": [
+        "The illustration does not show a skateboard.",
+        "The illustration shows a guitar, but it's being held *with* an easel, not actively *used* as requested in the prompt."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be actively using all three items (easel, skateboard, and guitar) simultaneously or in a clear sequence. For example: 'A happy 1-year-old child painting on an easel, sitting on a skateboard, and holding a guitar, together with a fluffy white bunny, in a starry night garden.'"
+    },
+    {
+      "id": "k32",
+      "name": "Leo",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k32/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 534,
+      "tokens_out": 137,
+      "image_sha256": "e00550b0b8ec071b23d5730b4f4b8fd5d789d7b61febc669ff574d022f74db54",
+      "reasons": [
+        "The child is only using roller skates. The prompt requires the child to be using a Magic kit *and* Dance shoes in addition to the roller skates.",
+        "The child appears much younger than 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be simultaneously using all three gifts: 'A happy 13-year-old child happily using a Magic kit *while* wearing roller skates and Dance shoes, together with a wise old turtle, in a starry night garden.' Also, emphasize the age of the child to ensure it's closer to 13."
+    },
+    {
+      "id": "k33",
+      "name": "Uma",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k33/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 141,
+      "image_sha256": "878608efbffd8bcd6d519c40eb9fad9036985223948c2122702ebba45ad07416",
+      "reasons": [
+        "Dance shoes are missing from the scene.",
+        "The child is playing *with* the items, but not *using* all of them. The speakers are present but not being used, and the baking supplies are present but not actively being used for baking."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively using all items: 'A happy 13-year-old child happily *driving* a Remote control car, *dancing* in Dance shoes, *baking* with baking supplies, and *listening to music* on speakers, together with a friendly giant panda, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k34",
+      "name": "Xara",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k34/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 118,
+      "image_sha256": "edfb2141af75077dc29fc1df6413fe1108306ec0471b21993cac3c2bd016717d",
+      "reasons": [
+        "The child is using a camera (binoculars are missing).",
+        "The fabric is missing.",
+        "The child appears much younger than 17 years old."
+      ],
+      "fix": "Revise the prompt to specifically request binoculars instead of a camera, add 'fabric draped nearby' to the description, and emphasize the child's age: 'A happy 17-year-old child happily playing with a chess set, fabric draped nearby, and binoculars, together with a little red fox, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k35",
+      "name": "Ian",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k35/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 519,
+      "tokens_out": 135,
+      "image_sha256": "02aa1bcb18d63f038ccb05ab24fb998f3572f74daba8115d23e1fd125949323a",
+      "reasons": [
+        "The prompt specifies the child should be 'playing with patterns', but the illustration does not show any patterns being used or present. The child is simply interacting with a bunny."
+      ],
+      "fix": "Revise the prompt to explicitly state *how* the child is playing with patterns. For example: 'A happy 5-year-old child happily arranging colorful pattern blocks, together with a fluffy white bunny, in a sunny bamboo forest.' or 'A happy 5-year-old child happily drawing patterns in the dirt with a stick, together with a fluffy white bunny, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k36",
+      "name": "Yuki",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k36/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 519,
+      "tokens_out": 26,
+      "image_sha256": "7a72be8c504827fe918ee431b882b5d8bb0f8761d425d870d0eb5a168ff6b7c9",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k37",
+      "name": "Paul",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k37/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 538,
+      "tokens_out": 146,
+      "image_sha256": "b7293aa50c3d384144e9068551fdb8bd1e140a17b841edafac2816287c1771cf",
+      "reasons": [
+        "The child is only using the telescope and binoculars, not the guitar and stable playset as requested.",
+        "The child appears much younger than 15 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child's age and to include the guitar and stable playset in the scene. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 15-year-old child happily playing with a Telescope, guitar, binoculars, and stable playset, together with a friendly giant panda, in a flower meadow at golden hour. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k38",
+      "name": "Isla",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k38/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 132,
+      "image_sha256": "3d4f765d623101763485c8ac3e8d38ef474c44f6d6ef4d2f89dfdaba12cb99cd",
+      "reasons": [
+        "The illustration does not show a star chart or a sewing kit.",
+        "The child is using what appears to be a handheld game console, not design software or a coding kit."
+      ],
+      "fix": "Revise the prompt to specifically request all four items (design software, star chart, coding kit, and sewing kit) to be visible and in use by the child. Clarify that the 'design software' should be visible on a screen, and the 'coding kit' should include recognizable components like wires or a small circuit board. Perhaps suggest arranging the items around the child in the meadow."
+    },
+    {
+      "id": "k39",
+      "name": "Owen",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k39/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 539,
+      "tokens_out": 194,
+      "image_sha256": "6d949104b07fe91b9ce83722dc6ab0e29785eabeb74f1f8752bfee298601f3d2",
+      "reasons": [
+        "The illustration does not show crafts, video games, or sports equipment prominently. Only a handheld game console is visible, and it's small and not the focus. The ballet outfit is present, but the other requested items are missing.",
+        "The prompt requests the child to be *playing* with these items, which isn't clearly demonstrated."
+      ],
+      "fix": "Revise the prompt to be more specific about the inclusion and interaction with all requested items. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 1-year-old child actively playing with crafts (like building blocks or painting), wearing a ballet outfit and holding a video game controller, with sports equipment (like a small ball or bat) nearby, together with a fluffy white bunny, in a flower meadow at golden hour. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k40",
+      "name": "Peter",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k40/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 109,
+      "image_sha256": "b081ff256eba543018b73175562be83f24ee2dcdd00e9791ba9723ce5e4ae3ce",
+      "reasons": [
+        "The child in the illustration appears to be much younger than 17 years old.",
+        "The prompt specifies 'Building blocks' but the image shows what appear to be simple cubes, not complex building blocks."
+      ],
+      "fix": "Revise the prompt to specify a younger age for the child (e.g., 'a happy 7-year-old child') and clarify the type of blocks desired. For example, 'a happy child playing with colorful LEGO building blocks'."
+    },
+    {
+      "id": "k41",
+      "name": "Uma",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k41/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 540,
+      "tokens_out": 167,
+      "image_sha256": "1d9836f5bae91dcbe7683d556f516790ceda832e1b4354a3a845a86f6a64b949",
+      "reasons": [
+        "The child is not actively *using* the magic kit, video games, tech gadgets, or flying toys - they are just present in the scene. The prompt specifically asks for the child to be *using* them.",
+        "The tech gadgets are very minimal and hard to identify. More emphasis on these items is needed."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively engaging with the gifts. For example: 'A happy 15-year-old child enthusiastically performing a magic trick with the magic kit, playing a video game on a handheld console, interacting with tech gadgets, and controlling a flying toy, together with a friendly giant panda, in a cozy snowy village.' Also, add 'clearly visible tech gadgets' to the prompt."
+    },
+    {
+      "id": "k42",
+      "name": "Seth",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k42/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 536,
+      "tokens_out": 145,
+      "image_sha256": "bfeea532f03b5927800ac998dc108c590cfb0bb2b54dc2f9920eb93c7da64514",
+      "reasons": [
+        "The sewing kit is not clearly visible. It's present but very small and doesn't show the child *using* it.",
+        "The ballet outfit is present, but it's a doll wearing it, not the child using it directly."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be *actively* using all gifts. For example: 'A happy 11-year-old child happily playing with a ballet outfit (wearing it or practicing a pose), using a Sewing kit (sewing something), inside a tent, and working on puzzles, together with a little red fox, in a cozy snowy village.'"
+    },
+    {
+      "id": "k43",
+      "name": "Xara",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k43/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 539,
+      "tokens_out": 176,
+      "image_sha256": "77efff662d649ed3a666dcbd0e9b2835e612f8c505218ceab352c893ea676982",
+      "reasons": [
+        "The child is wearing a tiara, and there are flying toys, but the music player and design software are not clearly visible or being used by the child.",
+        "The design software is represented by a laptop, but it's not clear the child is *using* it - they are just standing next to it."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively interacting with all four gifts: 'A happy 9-year-old child actively using a tiara, listening to a music player with headphones, controlling flying toys, and designing something on design software (like a laptop with a visible screen showing design elements), together with a fluffy white bunny, in a cozy snowy village. Ensure all four items are clearly visible and in use. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k44",
+      "name": "Owen",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k44/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 538,
+      "tokens_out": 161,
+      "image_sha256": "0bf2568d3a933f6ab8f3928e5ebecd5e0b7e7961f308ae87d04bd5efa1f57870",
+      "reasons": [
+        "The child appears much younger than 16 years old.",
+        "The child is looking through binoculars, but is not actively *using* the dollhouse, dance shoes, or art set. The art set is present, but not in use.",
+        "Dance shoes are not visible."
+      ],
+      "fix": "Revise the prompt to specify a younger child (e.g., 8-10 years old) if that is the desired aesthetic.  Add 'actively playing with' before the list of gifts. Explicitly request the inclusion of dance shoes. For example: 'A happy child actively playing with a dollhouse, dance shoes, binoculars, and art set, together with a wise old turtle, in a cozy snowy village.'"
+    },
+    {
+      "id": "k45",
+      "name": "Sam",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k45/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 534,
+      "tokens_out": 152,
+      "image_sha256": "5f1824f2d821d2c5cfa155c92b520b849c64807f1ffb76456eaaf81c5b18304c",
+      "reasons": [
+        "The child is wearing a tiara and using a tea set, but the board game is not clearly visible. It's partially obscured and doesn't stand out as a key element of the scene.",
+        "The child appears to be around 7-8 years old, not 15 as specified in the prompt."
+      ],
+      "fix": "Revise the prompt to emphasize the visibility of the board game. Specifically, add 'a clearly visible board game being played' to the description. Also, adjust the prompt to specify a younger age for the child, or instruct the model to create a 15-year-old child, as the current image depicts a much younger child."
+    },
+    {
+      "id": "k46",
+      "name": "Alice",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k46/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 128,
+      "image_sha256": "828dd3e6521119663b40603d33a3a7cc905099b7658b36efc26df0b5dde6e2e1",
+      "reasons": [
+        "The child appears much younger than 15 years old.",
+        "The dress is a yellow gown, not specifically a 'Princess dress' as implied by the brief. It lacks typical princess dress features (e.g., tiara, more elaborate design)."
+      ],
+      "fix": "Revise the prompt to explicitly state the child's age and request a more traditionally styled princess dress with details like a tiara or more ornate design.  Specifically mention 'a 15-year-old child' and 'a princess dress with a tiara and elaborate design'."
+    },
+    {
+      "id": "k47",
+      "name": "Fiona",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k47/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 521,
+      "tokens_out": 147,
+      "image_sha256": "3e2eb2fe012181119884abb134805e63a6e2d3416bbd1851c2e54e8f5662f06b",
+      "reasons": [
+        "The child is holding a jump rope, but is not actively *using* it - they are not jumping or swinging it in a way that demonstrates play. The rope is on the ground and appears more like they are walking with it.",
+        "The prompt specifies an 8-year-old child, but the child in the image appears younger."
+      ],
+      "fix": "Revise the prompt to emphasize the action of jumping or swinging the rope. For example: 'A happy 8-year-old child joyfully jumping rope with a fluffy white bunny in a starry night garden.' Also, clarify the age of the child to ensure it aligns with the desired aesthetic."
+    },
+    {
+      "id": "k48",
+      "name": "Frank",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k48/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 131,
+      "image_sha256": "9bebe179980e43796cfe90d6504248807a5ab5398b7a186362f1f1584dacc559",
+      "reasons": [
+        "The child is not using a hula hoop. The prompt specifically states 'a child using this gift: hula hoop'."
+      ],
+      "fix": "Add 'The child is actively using a hula hoop' to the prompt. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 18-year-old child happily playing with a hula hoop, together with a wise old turtle, in a starry night garden. The child is actively using a hula hoop. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k49",
+      "name": "Tina",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k49/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 148,
+      "image_sha256": "8c044a55175232b5dd58cfae28443c3275f2c93c178521da7f0e59437a218fb9",
+      "reasons": [
+        "The child is *in* a sleeping bag, but not actively *playing* with it. The prompt asks for the child to be happily playing with the items.",
+        "The child is not interacting with the tracks or tackle box; they are simply present around the child.",
+        "The child appears to be sleeping, not happily playing."
+      ],
+      "fix": "Revise the prompt to emphasize active play. For example: 'A happy 1-year-old child actively playing with a sleeping bag, tackle box, and tracks, together with a friendly giant panda, in a sunny bamboo forest. The child should be engaged in play with the items, not just near them.'"
+    },
+    {
+      "id": "k50",
+      "name": "Uma",
+      "job_id": "aijob-e00p6wgkq5q5xp18r6",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g01-resume/cards/k50/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 166,
+      "image_sha256": "531c614eda202c4bed0de2d6640bd8a5fa43ced805b208042141a971969d5912",
+      "reasons": [
+        "The child is lying *on* a sleeping bag, but isn't actively *using* it in a playful way (e.g., zipped up, pretending it's a fort).",
+        "The 'patterns' element is missing. There's no visible pattern on anything in the scene.",
+        "The karaoke machine is present, but the child isn't actively using it (e.g., singing into a microphone)."
+      ],
+      "fix": "Revise the prompt to emphasize active use of the items. For example: 'A happy 5-year-old child happily *singing into* a Karaoke machine *while inside* a sleeping bag, surrounded by colorful patterns, together with a little red fox, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k51",
+      "name": "Quinn",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k51/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 159,
+      "image_sha256": "95fa829fcc9ada705507a17ded4457ae92aaa5790bab6c9dcac60ab0005eb6a4",
+      "reasons": [
+        "The child appears much younger than 17 years old.",
+        "The child is using a microphone, but not a telescope as requested.",
+        "The image shows a tripod with a microphone, not a telescope."
+      ],
+      "fix": "Revise the prompt to emphasize the age of the child (17 years old) and specifically request both a telescope *and* a microphone. Clarify that the telescope should be visible and in use. For example: 'A happy 17-year-old child happily playing with a Telescope *and* a microphone, together with a fluffy white bunny, in a sunny bamboo forest. The child should be actively using both the telescope and microphone. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k52",
+      "name": "Alex",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k52/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 533,
+      "tokens_out": 141,
+      "image_sha256": "9313926af6e7be189a88df442f19bec58af38ab1970d52826409bc7525458c30",
+      "reasons": [
+        "The illustration does not show comic books or a sleeping bag. Only the chess set is present.",
+        "The child is not 'happily playing' - they appear focused on the chess game, but there's no indication of joy or active play."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is actively engaged with all three gifts (comic books, chess set, and sleeping bag). For example: 'A happy 5-year-old child happily reading comic books while a chess set is set up nearby and a sleeping bag is rolled out, together with a wise old turtle, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k53",
+      "name": "Tina",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k53/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 538,
+      "tokens_out": 191,
+      "image_sha256": "6e082cb3a72300f837ceef8cf2764ce474914dfe53f7cf456662ab0dc39daadd",
+      "reasons": [
+        "The child is depicted as much younger than 17 years old.",
+        "Board games and a jewelry making kit are not clearly visible or being used. While there are small containers that *could* be jewelry making supplies, it's not definitive.",
+        "The child is using baking supplies, but it's not clear they are *happily* playing with them, as requested in the prompt."
+      ],
+      "fix": "Revise the prompt to specify the child's age more clearly (e.g., 'a teenage child, around 17 years old'). Add more detail to the prompt to ensure the board game and jewelry making kit are clearly visible and in use, for example: 'The child is playing a board game with the panda, and also stringing beads from a jewelry making kit.' Emphasize the child's happy expression and engagement with the activities."
+    },
+    {
+      "id": "k54",
+      "name": "Noah",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k54/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 528,
+      "tokens_out": 149,
+      "image_sha256": "04dee870b4d36385c0605221d19e2d39e5f680879f3a170d98fd86e93e3f0e85",
+      "reasons": [
+        "The prompt requests 'space toys' but they are not visible in the image.",
+        "The child appears younger than 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request visible space toys alongside the microscope, and emphasize the child's age as 13. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 13-year-old child happily playing with a microscope *and visible space toys* (e.g., a rocket model, planets), together with a little red fox, in a flower meadow at golden hour. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k55",
+      "name": "Adam",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k55/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 163,
+      "image_sha256": "765b8411fa511feff294e1eb2d529212270caaf09f59c67a062dc53b574c510f",
+      "reasons": [
+        "The illustration does not show any Unicorns, despite the prompt explicitly stating 'playing with Unicorns'.",
+        "The child's age is not clearly 12 years old; they appear much younger."
+      ],
+      "fix": "Revise the prompt to specifically emphasize the presence of Unicorns and adjust the description to better reflect a 12-year-old child. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 12-year-old child happily playing *with several Unicorns* and a fluffy white bunny, in a flower meadow at golden hour. The child should appear to be around 12 years old. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k56",
+      "name": "Xara",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k56/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 165,
+      "image_sha256": "d44d3e1c41d5e00b78c692f35e2f43123d9d6bfc0e33df176aa8fc7959c368f4",
+      "reasons": [
+        "The child is interacting with a turtle and a dinosaur tail, but the prompt specifically requests the child playing *with* dinosaurs (plural). The image shows only a partial dinosaur (the tail).",
+        "The child appears much younger than 16 years old."
+      ],
+      "fix": "Revise the prompt to emphasize multiple dinosaurs and specify the child's age more clearly. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 16-year-old child happily playing with several Dinosaurs, together with a wise old turtle, in a flower meadow at golden hour. Cute, gentle, detailed, no text. The child should be actively engaged with the dinosaurs, not just near them.'"
+    },
+    {
+      "id": "k57",
+      "name": "Xander",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k57/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 529,
+      "tokens_out": 26,
+      "image_sha256": "3b3224e39485b20d4e9ff77f4eb548fefbc44316401870cdf291fc0aa66b2e07",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k58",
+      "name": "Tina",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k58/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 538,
+      "tokens_out": 158,
+      "image_sha256": "8b75d4d0141171939b777157bb7ba8f946e6f1c335f94da525de2f5f05fd80c2",
+      "reasons": [
+        "The illustration shows roller skates, but does not show patterns, a hula hoop, or tools.",
+        "The child appears younger than 17 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of patterns, a hula hoop, and tools in the scene. Also, specify that the child should appear to be 17 years old. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 17-year-old child happily playing with roller skates, patterns, a hula hoop, and tools, together with a little red fox, in a cozy snowy village. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k59",
+      "name": "Zoe",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k59/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 141,
+      "image_sha256": "0c0331c47be1e577964fbf4dac388f4f8b8935977ed190ee2aa7184df6a3a6a7",
+      "reasons": [
+        "The child appears much younger than 15 years old.",
+        "The child is wearing ballet slippers, but not a full ballet outfit.",
+        "The hula hoop is present, but the child isn't actively *playing* with it - it's just on the ground."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age (e.g., 'a 15-year-old child with the physical characteristics of a teenager') and to show the child actively using both the ballet outfit (e.g., practicing a pose) and the hula hoop (e.g., spinning it)."
+    },
+    {
+      "id": "k60",
+      "name": "Iris",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k60/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 161,
+      "image_sha256": "70625fbd4b1f7b9e81b6537727ddda6779f499007708700b4cc8f4b4ab4ed133",
+      "reasons": [
+        "The child is holding what appears to be a remote control, not filament. Filament is a material used in 3D printing and should be visible as a spool or being used with a 3D printer.",
+        "The child appears much younger than 18 years old."
+      ],
+      "fix": "Revise the prompt to specifically request the child to be holding filament (e.g., a spool of filament or actively using it with a small 3D printer) and clarify the child's age to be closer to 18. For example: 'A happy 18-year-old child happily playing with a Drone and holding a spool of filament, together with a wise old turtle, in a cozy snowy village.'"
+    },
+    {
+      "id": "k61",
+      "name": "Frank",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k61/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 536,
+      "tokens_out": 132,
+      "image_sha256": "3f7ab95b34f6137067cf8ad002ad8e80f664ce1da770ce23f49de4b13f912053",
+      "reasons": [
+        "The illustration does not show video games, a fishing guide, or dolls. Only puzzles are present.",
+        "The child appears much younger than 18 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of video games, a fishing guide, and dolls alongside the puzzles. Also, specify that the child should appear to be 18 years old. For example: 'A happy 18-year-old child happily playing with puzzles, video games, a fishing guide, and dolls, together with a friendly giant panda, in a starry night garden.'"
+    },
+    {
+      "id": "k62",
+      "name": "Ethan",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k62/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 520,
+      "tokens_out": 110,
+      "image_sha256": "e340a59fc14978113179c199676f4cb3077ed9d96ce848d16f8c814aeff5716e",
+      "reasons": [
+        "The child appears much younger than 16 years old.",
+        "The prompt specifies 'warm colors' but the image is predominantly cool-toned (blues and purples)."
+      ],
+      "fix": "Revise the prompt to specify the child's age more clearly (e.g., 'a 16-year-old child with youthful features') and emphasize warmer color tones (e.g., 'soft watercolor, predominantly warm colors like oranges, yellows, and reds')."
+    },
+    {
+      "id": "k63",
+      "name": "Zara",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k63/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "463e4c0b1429a4764f8632e5da0e95b30a77fcadeed56b803a3bdefd201783d2",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k64",
+      "name": "Daisy",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k64/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 526,
+      "tokens_out": 26,
+      "image_sha256": "b058b19870256bb4c5974d477caa1b684109a57a9bae8a531cfc96c3de390487",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k65",
+      "name": "Kate",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k65/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 116,
+      "image_sha256": "36d168e95a0a54fbeae188a598e8adf44ebea1b91480fb7a3c948066150a9c8a",
+      "reasons": [
+        "The illustration shows a child playing chess, but does not show the child using dance shoes or a scrapbook.",
+        "The child's age is not clearly 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be *actively* using all three gifts (dance shoes, scrapbook, and chess set) simultaneously or in a clearly visible sequence. Add 'a 13-year-old girl' to the prompt to be more specific about the child's age."
+    },
+    {
+      "id": "k66",
+      "name": "Nora",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k66/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 141,
+      "image_sha256": "df2b03676c553d71ebce0221f853f3c2670d3bc97822302cb6676d69b89ed44c",
+      "reasons": [
+        "The child is shown playing with a model car, but the dollhouse and dolls are missing.",
+        "The child appears much younger than 15 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state all three items (dollhouse, model cars, and dolls) must be visible and in use by the child. Also, clarify the child's age to ensure it's closer to 15 years old. For example: 'A happy 15-year-old child happily playing with a dollhouse, model cars, and dolls, together with a little red fox, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k67",
+      "name": "Xander",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k67/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 536,
+      "tokens_out": 174,
+      "image_sha256": "2e95659f7c8d20aafb9db32c76c1bc8baaf0813e21494f0a0cf3d584c5bfceef",
+      "reasons": [
+        "The child is not 17 years old, they appear much younger.",
+        "The roller skates and dolls are not visible in the illustration.",
+        "The child is playing chess, but not using the easel or roller skates."
+      ],
+      "fix": "Revise the prompt to explicitly state the child's age as 17 and ensure all requested items (chess set, easel, roller skates, and dolls) are actively being used by the child in the scene. Add '17-year-old' to the prompt and specify the child is interacting with all the items. For example: 'A happy 17-year-old child happily painting on an easel, playing chess, using roller skates, and playing with dolls, together with a fluffy white bunny, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k68",
+      "name": "Mia",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k68/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 539,
+      "tokens_out": 130,
+      "image_sha256": "c83162be4e512c9bee5a772fdf0bf6ec818e3f2649d6729c9c60ae49800d725b",
+      "reasons": [
+        "The music player and racing track are missing from the scene.",
+        "The child is using the paint set and photo album, but not all gifts are being used as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state that all four gifts (music player, racing track, photo album, and paint set) must be visible and in use by the child. For example: 'A happy 7-year-old child happily playing with a music player, racing track, photo album, and paint set, together with a wise old turtle, in a sunny bamboo forest.'"
+    },
+    {
+      "id": "k69",
+      "name": "Peter",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k69/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 129,
+      "image_sha256": "d879f49aae6e1579f0b9360006fdd5532b8563e60e5e48d02734097e60e43370",
+      "reasons": [
+        "The child is playing with Lego, but is not wearing the Princess dress as requested.",
+        "The child appears younger than 11 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child *must* be wearing a princess dress *while* playing with the Lego set, and to emphasize the child's age as 11 years old. For example: \"A happy 11-year-old child wearing a princess dress and happily playing with a Lego set, together with a friendly giant panda, in a flower meadow at golden hour.\" "
+    },
+    {
+      "id": "k70",
+      "name": "Brooke",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k70/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 541,
+      "tokens_out": 166,
+      "image_sha256": "4a6d5e1b44f73bef58d754b14262ceed5dd1c125c8875921d8bd413536cec70c",
+      "reasons": [
+        "The illustration does not show a sleeping bag, dollhouse, or dinosaurs. The child is only interacting with a fox and appears to be sleeping on a pillow, not using the specified gifts.",
+        "The star chart is represented by stars in the background, but not as a chart being *used* by the child."
+      ],
+      "fix": "Revise the prompt to explicitly state the child must be actively *playing with* or *using* the star chart, sleeping bag, dollhouse, and dinosaurs. For example: 'A happy 6-year-old child happily playing with a star chart, *lying in* a sleeping bag, playing with a dollhouse, and dinosaurs, together with a little red fox, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k71",
+      "name": "Hannah",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k71/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 533,
+      "tokens_out": 153,
+      "image_sha256": "fc7f6b134aa837b5e72639f40bf2bef7dd2a106a3036733617270d6095777a09",
+      "reasons": [
+        "The prompt requests the child to be playing with a Sewing kit and patterns, but these are not visible in the illustration. Only the RC helicopter is present.",
+        "The child is interacting with the RC helicopter remote control, not the helicopter itself."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be interacting with all three gifts: 'A happy 4-year-old child happily playing with a Sewing kit, RC helicopter, and patterns, together with a fluffy white bunny, in a flower meadow at golden hour.' Consider adding details about how the child is using each item (e.g., 'sewing a patch', 'flying the helicopter', 'choosing patterns')."
+    },
+    {
+      "id": "k72",
+      "name": "Seth",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k72/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 26,
+      "image_sha256": "09bc06bd2fe5e9fbda47618c9ae568e05e977b1f4ab0313c9480e93765c8ff9c",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k73",
+      "name": "Mia",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k73/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 528,
+      "tokens_out": 159,
+      "image_sha256": "d7f6b89161b816da9dc488a1547810db35aa65c10c2d576adb0b8a2fcec3c8cf",
+      "reasons": [
+        "The child in the image is not 14 years old, they appear much younger.",
+        "Only one child is shown using the tiara, the prompt asks for 'a child' implying at least one child using both the tiara and tech gadgets.",
+        "The tech gadget is only being held by the panda, not used by a child."
+      ],
+      "fix": "Revise the prompt to specify the age of the child as 14 and ensure both the tiara and tech gadgets are actively being used *by* the child. For example: 'A happy 14-year-old child happily playing with a tiara and using tech gadgets, together with a friendly giant panda, in a cozy snowy village.'"
+    },
+    {
+      "id": "k74",
+      "name": "Henry",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k74/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 528,
+      "tokens_out": 26,
+      "image_sha256": "2b4dd361ff526284ffcd3524cd8248a5e9a93475caecfdbac5d7a4f691a5afd1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k75",
+      "name": "Noah",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k75/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 528,
+      "tokens_out": 146,
+      "image_sha256": "6c5a616b63d9df9a2c139b2cdc458940ed2ed296a767fb83bf839ef530321815",
+      "reasons": [
+        "The child in the image appears much younger than 17 years old.",
+        "There is no fishing guide visible in the image, only a child with a fishing rod and bunnies."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age as 17 and explicitly include a fishing guide in the scene. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 17-year-old child happily playing *with a fishing guide* while using a fishing rod, together with a fluffy white bunny, in a cozy snowy village. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k76",
+      "name": "Seth",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k76/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 130,
+      "image_sha256": "9fabc82266b93dcf2753b861fb9d5125e24cb748ac9d6fc0e9b5bc6276476c51",
+      "reasons": [
+        "The art set is not visible. While there is a paint set, the prompt specifically requests a paint set, microphone, *and* art set.",
+        "The child is not clearly 'playing' with the items, more just holding them."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively using all three items (paint set, microphone, and art set) in a playful manner. Add 'visible art set' to the 'Must show' list. For example: 'Must show: a child actively using a paint set, microphone, and visible art set.'"
+    },
+    {
+      "id": "k77",
+      "name": "Iris",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k77/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 527,
+      "tokens_out": 26,
+      "image_sha256": "396b751b0079b12ba7286e8d8c842222ad7109893116bf298746aeb243affcd3",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k78",
+      "name": "Mia",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k78/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 539,
+      "tokens_out": 115,
+      "image_sha256": "10d7870f17f71c425953aee325e06cc29c18d1198d6ce87dfa89caa9065d4748",
+      "reasons": [
+        "The illustration does not show a coding kit, space toys, or drawing supplies. Only a chess set is present.",
+        "The prompt requests all four gifts to be shown."
+      ],
+      "fix": "Revise the prompt to explicitly state the need for all four gifts to be visible in the scene. For example: 'A happy 8-year-old child happily playing with a coding kit, chess set, space toys, and drawing supplies, together with a little red fox, in a starry night garden.'"
+    },
+    {
+      "id": "k79",
+      "name": "Paul",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k79/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "ccf1f12c83cfcd9e16dd63ca394d3a062987eece3de2020b1170611114c2b0bb",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k80",
+      "name": "Emma",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k80/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 138,
+      "image_sha256": "e7545a98488da2783366a5b96dbdb5e3b47f0c1abd7abfa0bc5f4f4ab20c8668",
+      "reasons": [
+        "The illustration shows a child with a book and a skateboard, but does not show a trampoline.",
+        "The child appears much younger than 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request a trampoline in the scene and emphasize the child's age as 13. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 13-year-old child happily playing with Books, skateboard, and Trampoline, together with a wise old turtle, in a starry night garden. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k81",
+      "name": "Riley",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k81/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 103,
+      "image_sha256": "551c0a5bccedddf271e541106c0121c5a6772a5f22b7207c53c376a9b8863f3d",
+      "reasons": [
+        "The child appears much younger than 14 years old.",
+        "Speakers are not visible in the illustration."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age (e.g., 'a 14-year-old child with the physical characteristics of a 14-year-old') and explicitly request the inclusion of speakers (e.g., 'Trampoline, headphones, and speakers are clearly visible')."
+    },
+    {
+      "id": "k82",
+      "name": "Eva",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k82/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 113,
+      "image_sha256": "749bd7d75606db4bb75c3b4c8a25bacc5c8a45eaedc646325b2f0473da30495b",
+      "reasons": [
+        "The child in the image appears to be much younger than 17 years old.",
+        "The child is holding the helicopter, not *using* it (flying it).",
+        "There is a small logo/signature in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the child's age as 17 and emphasize the child is actively flying the RC helicopter, not just holding it. Add 'no signature' to the 'Must not show' section."
+    },
+    {
+      "id": "k83",
+      "name": "Henry",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k83/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 534,
+      "tokens_out": 113,
+      "image_sha256": "9fed296b4b59ecd62f9e03a26ac9a336f29f5b02fbb9a24ce3d2b3258b81f020",
+      "reasons": [
+        "The illustration shows a child using a jewelry making kit, but does not show any sports equipment or tracks.",
+        "The child appears younger than 14 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of sports equipment and tracks in the scene, and specify the child's age as 14. For example: 'Storybook scene... A happy 14-year-old child happily playing with Jewelry making kit, Sports equipment, and tracks...'"
+    },
+    {
+      "id": "k84",
+      "name": "Yara",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k84/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 520,
+      "tokens_out": 26,
+      "image_sha256": "c8c412af7e68cba12be74a5c8371a376682fd86737ace8faef7f8d96298b7ad0",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k85",
+      "name": "Kara",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k85/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 522,
+      "tokens_out": 26,
+      "image_sha256": "c71fcee915987e3316c8756d7ae5caae11fe3f25f3fefc06bfd28682c2d75f17",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k86",
+      "name": "Zoe",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k86/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 523,
+      "tokens_out": 126,
+      "image_sha256": "3785a1f49ec3fb5f03407a48f227bca34d87f65e3f8d6b6695112214feabfeff",
+      "reasons": [
+        "The child is not using a star chart, despite the prompt explicitly stating 'a child using this gift: star chart'. The image shows a child interacting with a fox, but no star chart is present."
+      ],
+      "fix": "Revise the prompt to specifically instruct the image generator to include a star chart in the child's hands or being actively used by the child. For example: 'A happy 7-year-old child happily looking at and pointing to a star chart, together with a little red fox, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k87",
+      "name": "Alex",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k87/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 525,
+      "tokens_out": 26,
+      "image_sha256": "eecbb34c50c4dcef4f184ff6b153bb1967111061cf6f45f62246dc42cae7274e",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k88",
+      "name": "Quinn",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k88/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 110,
+      "image_sha256": "646064ffa52f6c2c14ab3c0e30e296741eb812b977385b1a179c07a15526dc4a",
+      "reasons": [
+        "The child appears much younger than 17 years old.",
+        "The prompt requests a 'flower meadow at golden hour', while the illustration shows a meadow, the golden hour aspect is not strongly conveyed."
+      ],
+      "fix": "Revise the prompt to specify a more mature-looking child (e.g., 'a 17-year-old with features suggesting their age') and emphasize the golden hour lighting (e.g., 'strong golden hour light with long shadows')."
+    },
+    {
+      "id": "k89",
+      "name": "Tara",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k89/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 141,
+      "image_sha256": "e937f6375a0f27b15f53d3f654aae67e7696b8fb7b5a2f64f4d46658b2b53b2c",
+      "reasons": [
+        "The fishing guide and camping gear are present but not clearly being *used* by the child. The prompt specifically requests the child 'using' these gifts.",
+        "The illustration includes a signature which could be considered lettering."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively interacting with the fishing guide and camping gear, for example: 'A happy 1-year-old child happily playing with speakers, *reading* a fishing guide, and *setting up* camping gear, together with a friendly giant panda, in a cozy snowy village.' Also, add 'no signatures' to the 'Must not show' list."
+    },
+    {
+      "id": "k90",
+      "name": "Gina",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k90/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 538,
+      "tokens_out": 152,
+      "image_sha256": "3709012cb21cb4166be0c86658e060fe292d8643c41398f6e981c360deff6eda",
+      "reasons": [
+        "The prompt requests musical instruments and tracks, which are not clearly visible in the image. Only a karaoke machine and chess set are present.",
+        "The child appears younger than 13 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request multiple musical instruments and tracks alongside the karaoke machine and chess set. Also, specify details to ensure the child appears to be 13 years old (e.g., height, facial features). For example: 'A happy 13-year-old child happily playing with a Karaoke machine, a guitar, a piano, and music tracks, alongside a chess set, together with a little red fox, in a cozy snowy village.'"
+    },
+    {
+      "id": "k91",
+      "name": "Ian",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k91/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 525,
+      "tokens_out": 174,
+      "image_sha256": "597ede28b5e1a62a155708eaafc83e846ab23825bb8cec62a9a8ad6fd56c884c",
+      "reasons": [
+        "The prompt requests a tent, which is not visible in the illustration.",
+        "The prompt requests the child to be 'happily playing' with both the chess set *and* the tent. The child is only playing with the chess set."
+      ],
+      "fix": "Revise the prompt to explicitly state the tent should be near the child and bunny, and emphasize the child is interacting with both the chess set and the tent. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 5-year-old child happily playing with a chess set *and* a tent, together with a fluffy white bunny, in a cozy snowy village. The tent should be set up near the child and bunny. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k92",
+      "name": "Hugo",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k92/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 527,
+      "tokens_out": 140,
+      "image_sha256": "d95a8e06767bfe5da7d253efbcefcc260a9c4026192404010e2288b667fb8f5b",
+      "reasons": [
+        "The illustration does not show dinosaurs.",
+        "The star chart is present, but it's unclear if the child is actively *using* it - it could just be being held."
+      ],
+      "fix": "Revise the prompt to explicitly state the dinosaurs should be interacting with the child and turtle, and to emphasize the child is actively studying or using the star chart. For example: 'A happy 9-year-old child happily playing with a star chart and dinosaurs, together with a wise old turtle, in a cozy snowy village. The child is actively looking at the star chart and pointing at constellations while dinosaurs look on curiously.'"
+    },
+    {
+      "id": "k93",
+      "name": "Charlie",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k93/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 186,
+      "image_sha256": "d41157b65eb646944c42308386673dc125064f6c26b6d55d03ae58fbf1776c9f",
+      "reasons": [
+        "The prompt specifies a 'stable playset' which isn't clearly visible. While there's a rover-like toy, it doesn't represent a stable playset as typically understood (e.g., a farm, castle, or building blocks).",
+        "The child is wearing an astronaut costume, but is not actively *playing* with the playset. They are simply sitting near it."
+      ],
+      "fix": "Revise the prompt to: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 9-year-old child happily playing *with* a stable playset (like a farm or castle) and an astronaut costume, together with a friendly giant panda, in a starry night garden. The child should be actively engaged with the playset. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k94",
+      "name": "Leo",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k94/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 535,
+      "tokens_out": 185,
+      "image_sha256": "9bd63478f88cf4b5d9baaafee7872233984de9a69d43f8682af51c8fe0a3d1bf",
+      "reasons": [
+        "The prompt requests the child to be playing with chess set, tech gadgets, Books, and piano, but the illustration only shows the child playing with a chess set and books. The tech gadgets and piano are missing.",
+        "The prompt specifies a 'starry night garden', but the garden is not very prominent in the image."
+      ],
+      "fix": "Revise the prompt to explicitly state the inclusion of tech gadgets and a piano alongside the chess set and books. Add 'lush garden' to emphasize the garden setting. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 6-year-old child happily playing with a chess set, tech gadgets, books, and a piano, together with a little red fox, in a lush starry night garden. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k95",
+      "name": "Xara",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k95/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "8fbbd927c6ca7c7854850a082bca6958a192abf646f546e00fda878e7f5768da",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k96",
+      "name": "Henry",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k96/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 131,
+      "image_sha256": "05e65669778ce567dbce7a10d521c8e8b518a479853734e9292a52c919cd9f3b",
+      "reasons": [
+        "Books are not visible in the illustration.",
+        "The child is interacting with the tackle box and camera, but not actively *using* them in a way that demonstrates play (e.g., taking a photo, organizing tackle)."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be actively using all three items: 'A happy 1-year-old child taking a photo with the camera, looking at a book, and opening/exploring the tackle box, happily playing with these items, together with a wise old turtle, in a starry night garden.'"
+    },
+    {
+      "id": "k97",
+      "name": "Ian",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k97/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 526,
+      "tokens_out": 141,
+      "image_sha256": "cd1ed7a5a39236032d7f5dcab4293b0afb4da573963741754f62739acfbd0871",
+      "reasons": [
+        "The child is shown using a telescope, but drawing supplies are missing.",
+        "The child appears much younger than 17 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of drawing supplies alongside the telescope. Also, specify that the child should appear to be 17 years old. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 17-year-old child happily playing with a Telescope *and* drawing supplies, together with a friendly giant panda, in a sunny bamboo forest. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k98",
+      "name": "Caleb",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k98/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 523,
+      "tokens_out": 137,
+      "image_sha256": "f3f42c53111a0cd58d45e8a9040321b8b27eded4758108a834ecf84542493215",
+      "reasons": [
+        "The prompt asks for the child to be *using* crafts and filament, but the image shows the child *with* crafts and filament, and it's not clear they are actively engaged with them. The filament appears to be just lying next to them.",
+        "The child appears younger than 8 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively using the crafts and filament, for example: 'A happy 8-year-old child actively creating with crafts and filament, together with a little red fox, in a sunny bamboo forest.' Also, specify the age more clearly."
+    },
+    {
+      "id": "k99",
+      "name": "Brooke",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k99/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 534,
+      "tokens_out": 137,
+      "image_sha256": "b0ea58c69b192bba3134c1626281e49f659ed234e426fca0cd5d9f3d68e3b2e1",
+      "reasons": [
+        "The illustration only shows a train set. It does not show video games or science experiments as requested in the 'Must show' section.",
+        "The child appears much younger than 15 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of video games and science experiments alongside the train set. Add 'a 15-year-old' to the prompt to ensure the correct age is depicted. For example: 'Storybook scene... A happy 15-year-old child happily playing with a Train set, Video games, and conducting science experiments, together with...'"
+    },
+    {
+      "id": "k100",
+      "name": "Victor",
+      "job_id": "aijob-e00agknwg5dfsempks",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g02/cards/k100/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 535,
+      "tokens_out": 146,
+      "image_sha256": "bb8ba0d6b0755c74a1404b1c89ee2c7beb08b058f47d4fc2f3cbc222edaaa1a2",
+      "reasons": [
+        "The illustration does not show a planetarium or a karaoke machine. Only a telescope and a drone are present.",
+        "The child is only using the telescope, not all the gifts as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state that all four gifts (planetarium, telescope, drone, and karaoke machine) should be visible and the child should be interacting with each of them. For example: 'A happy 7-year-old child happily playing with a planetarium, telescope, drone, and karaoke machine, together with a wise old turtle, in a sunny bamboo forest. The child should be shown actively using each of these gifts.'"
+    },
+    {
+      "id": "k101",
+      "name": "Tina",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k101/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 138,
+      "image_sha256": "4f39c1c037f896785e4168e81f7c08df5e519b52e6dd507edaa2986fc7d6f03e",
+      "reasons": [
+        "The prompt requests the child to be playing with both a Fishing rod *and* Board games, but the illustration only shows the fishing rod.",
+        "The prompt states the child is 16 years old, but the child appears much younger in the illustration."
+      ],
+      "fix": "Revise the prompt to: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 16-year-old child happily playing with Fishing rod *and* Board games, together with a friendly giant panda, in a flower meadow at golden hour. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k102",
+      "name": "Yuki",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k102/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 135,
+      "image_sha256": "9dc4256a22359e5e4bb97d5b0e0f26598acc9b551344542fc7ae6fca76364e27",
+      "reasons": [
+        "The child in the illustration appears much younger than 14 years old.",
+        "The tracks are very small and don't appear to be a significant element of play; the child is interacting with the fox, not the tracks themselves."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age (e.g., 'a 14-year-old child building a track layout...') and to ensure the tracks are a more prominent feature of the scene, showing the child actively engaged with them (e.g., building, arranging, or playing with a train on the tracks)."
+    },
+    {
+      "id": "k103",
+      "name": "Carter",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k103/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "a0271b46b5e6acf742dad0bb77a87bd5c6650b7fde4bfc7d85088061d46a96f1",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k104",
+      "name": "Ruby",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k104/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 535,
+      "tokens_out": 160,
+      "image_sha256": "c1e16c898b05bfca44a6c88669711f1ec09e22e1638dff1040e8939f86a089b2",
+      "reasons": [
+        "The prompt requests 'tech gadgets' and a 'star chart', but these are not clearly visible in the image. While there's a star, it's not a 'star chart' as described. The 'tech gadgets' are missing entirely."
+      ],
+      "fix": "Revise the prompt to be more specific about the tech gadgets (e.g., 'a small telescope, a handheld digital microscope') and the star chart (e.g., 'a rolled-up star chart showing constellations'). Also, emphasize the presence of *all* requested elements: 'a child using science experiments *and* a star chart *and* tech gadgets'. Consider adding 'visible star chart' to the 'Must show' list."
+    },
+    {
+      "id": "k105",
+      "name": "Hannah",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k105/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 520,
+      "tokens_out": 80,
+      "image_sha256": "9d011f28e95ed3167f67ba1de229eefa805474d8cabc45ad66412a4bedb8e77b",
+      "reasons": [
+        "The child is not using a scrapbook. They are interacting with a panda, but the key element of the prompt - the scrapbook - is missing."
+      ],
+      "fix": "Add 'The child is actively using a scrapbook, perhaps decorating it or showing it to the panda.' to the prompt to ensure the scrapbook is visible and being used."
+    },
+    {
+      "id": "k106",
+      "name": "Felix",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k106/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 520,
+      "tokens_out": 132,
+      "image_sha256": "6b1b52630e1f41d8f80b9260237f2fafa6172601360a10fb3331d617875f4e22",
+      "reasons": [
+        "The child in the image appears much younger than 18 years old.",
+        "The child is offering beads to the fox, not necessarily *playing* with them in a way that demonstrates use."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age and clarify that they are actively engaged in a bead-related activity like stringing or creating something with the beads. For example: 'A happy 18-year-old child is stringing beads to make a necklace, happily playing with beads, together with a little red fox, in a cozy snowy village.'"
+    },
+    {
+      "id": "k107",
+      "name": "Kate",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k107/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 527,
+      "tokens_out": 130,
+      "image_sha256": "da71143cbff8834e235218fdf8eaf5b2f5aac408b0a4c0037f1af2876bf660da",
+      "reasons": [
+        "The fairy wand is not shown in the illustration.",
+        "The child is using the recipe book, but not the fairy wand as requested."
+      ],
+      "fix": "Add 'and holding a fairy wand' to the prompt to ensure the fairy wand is included in the illustration. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 5-year-old child happily playing with recipe book and holding a fairy wand, together with a fluffy white bunny, in a cozy snowy village. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k108",
+      "name": "Frank",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k108/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 537,
+      "tokens_out": 173,
+      "image_sha256": "5c8a1b87dd82d3f54f011314e7746aaeac2fb97a9cb536af30e89534e6ff6797",
+      "reasons": [
+        "The child is *near* the items (bookcase, planetarium, tech gadgets, soccer ball) but isn't actively *using* them. The prompt specifically asks for the child to be using the gifts.",
+        "There appears to be lettering/a signature in the bottom right corner, violating the 'Must not show' rule."
+      ],
+      "fix": "Revise the prompt to emphasize the action of *using* the gifts. For example: 'A happy 7-year-old child *reading a book from the bookcase*, *looking through the planetarium*, *playing with the tech gadgets*, and *kicking the soccer ball*, together with a wise old turtle, in a cozy snowy village.' Also, add 'no signature' to the 'Must not show' list."
+    },
+    {
+      "id": "k109",
+      "name": "Rose",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k109/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 528,
+      "tokens_out": 171,
+      "image_sha256": "fbf3c5949d277c9aa70324b5812c5ff933ffab900c99c892e0c62a2737d9bd10",
+      "reasons": [
+        "The child is playing with balls, which are sports equipment, but a star chart is not visible.",
+        "The child appears much younger than 12 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request a star chart alongside the sports equipment. Also, specify that the child should appear to be 12 years old. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 12-year-old child happily playing with Sports equipment *and looking at a star chart*, together with a friendly giant panda, in a starry night garden. Cute, gentle, detailed, no text. Must show: a child using this gift: Sports equipment, star chart. Must not show: lettering or logos.'"
+    },
+    {
+      "id": "k110",
+      "name": "Bob",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k110/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 135,
+      "image_sha256": "1e84f50c88e9fcc06701fc025d7219064120cd64a8d966897702da0b55e1e84c",
+      "reasons": [
+        "The child is using the tea set, but not the jewelry making kit. The prompt requires both to be visible in use.",
+        "The child is depicted as much younger than 16 years old."
+      ],
+      "fix": "Revise the prompt to specifically state the child is actively using *both* the jewelry making kit and the tea set simultaneously, and emphasize the child's age as 16. For example: 'A happy 16-year-old child happily using a Jewelry making kit *and* a tea set, together with a little red fox, in a starry night garden.'"
+    },
+    {
+      "id": "k111",
+      "name": "Diana",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k111/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 112,
+      "image_sha256": "647783ee6bd0b25e65ffb33f4059ed8a34e04bbb0686667701eb68ca060cf83e",
+      "reasons": [
+        "The scrapbook is not clearly visible.",
+        "The tools are present but not clearly being *used* by the child."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively using the scrapbook and tools with the tracks and camera. For example: 'A happy 6-year-old child happily playing with tracks, actively working on a scrapbook, using tools to assemble the tracks, and taking photos with a camera, together with a fluffy white bunny, in a starry night garden.'"
+    },
+    {
+      "id": "k112",
+      "name": "Diana",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k112/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 123,
+      "image_sha256": "f746104a6bd0504f904c52710622ec8beec0307a5b2ca9dbee1a083937a242e3",
+      "reasons": [
+        "The star chart and construction toys are not visible in the illustration.",
+        "The child is only shown using the guitar, not all three gifts."
+      ],
+      "fix": "Revise the prompt to explicitly state the need for all three gifts (star chart, guitar, and construction toys) to be actively used or prominently displayed in the scene. For example: 'A happy 4-year-old child happily looking at a star chart, playing a guitar, and building with construction toys, together with a wise old turtle, in a starry night garden.'"
+    },
+    {
+      "id": "k113",
+      "name": "Iris",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k113/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 522,
+      "tokens_out": 26,
+      "image_sha256": "4e942bbc301c8cb1f168c37f9bec41b6f0e696b5b164263c38aef89623d6ec64",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k114",
+      "name": "Lily",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k114/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 125,
+      "image_sha256": "9d8b66c0f2429ea7c4897143967546efe242c8c7da0c1f839056ce38eedd98d1",
+      "reasons": [
+        "The scrapbook is missing from the scene.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state 'include a scrapbook' and 'no signatures or logos'. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 5-year-old child happily playing with headphones, scrapbook, Building blocks, together with a little red fox, in a sunny bamboo forest. Cute, gentle, detailed, no text, no signatures or logos.'"
+    },
+    {
+      "id": "k115",
+      "name": "Uma",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k115/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "01c1a022502aa4d430d491c1a68cdda420420b954a5d52222ed091c8f5c06474",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k116",
+      "name": "Nora",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k116/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 520,
+      "tokens_out": 26,
+      "image_sha256": "39b31cc29d26df0028da556360e6b9c49e91c90a879e5e5fa081bbf370193484",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k117",
+      "name": "Sara",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k117/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 131,
+      "image_sha256": "bf1a5bc0049cee2b53bab27f85161347c20e00dd402dac3fcf0abd1d6fd5ae85",
+      "reasons": [
+        "The child is not playing *with* the model cars, they are simply near them. The prompt specifically asks for the child to be *using* the gift (model cars).",
+        "The child appears much younger than 16 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively playing with the model cars, for example: 'A happy 16-year-old child happily *playing with and racing* model cars, together with a friendly giant panda...'. Also, adjust the prompt to ensure the child's age is accurately represented."
+    },
+    {
+      "id": "k118",
+      "name": "Yuki",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k118/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "81f053d77f3a62faf51b67a474431cb8f551ea00a1b3a8e96ce70da7f83583e7",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k119",
+      "name": "Adam",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k119/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 533,
+      "tokens_out": 126,
+      "image_sha256": "a73ab0bc8bbd241f45280508846b31dc4858bcc42e16bd780582f6b28e50bcfb",
+      "reasons": [
+        "The Karaoke machine is missing from the illustration.",
+        "The child is not actively *using* all three gifts; they are interacting with the helicopter and the skateboard is on the ground, not being used."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be actively using all three gifts simultaneously or in a clear sequence. For example: 'A happy 3-year-old child singing into a Karaoke machine while simultaneously controlling an RC helicopter and standing on a skateboard, together with a fluffy white bunny, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k120",
+      "name": "Vera",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k120/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 524,
+      "tokens_out": 147,
+      "image_sha256": "1101906ff338371924bb15a01286eb0dff522b8d690128375a4a5c7be0ef949c",
+      "reasons": [
+        "The child is wearing a dress, but it is not clearly a 'Princess dress' as specified in the prompt. It's a simple, light-colored dress and lacks any princess-like details (crown, embellishments, etc.).",
+        "The child appears younger than 10 years old."
+      ],
+      "fix": "Revise the prompt to specifically request details that make the dress clearly identifiable as a 'Princess dress' (e.g., 'a child happily playing in a beautiful pink Princess dress with a crown and sparkling details'). Also, specify the child's age more clearly, or add 'appearing 10 years old' to the prompt."
+    },
+    {
+      "id": "k121",
+      "name": "Xander",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k121/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 530,
+      "tokens_out": 144,
+      "image_sha256": "204bfbf985ae197ae76ee17803a8ca29bdddfc86f9847a0c29d9e73735d0e81b",
+      "reasons": [
+        "The child in the image appears much younger than 14 years old.",
+        "Tools are not clearly visible or being used by the child.",
+        "The horse toys are present, but not prominently featured as being *played with*."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age (e.g., 'a 14-year-old child...') and specifically request the child actively using the tools with the tent and horse toys. For example: 'A 14-year-old child happily setting up a tent with horse toys and tools, assisted by a friendly giant panda, in a cozy snowy village.'"
+    },
+    {
+      "id": "k122",
+      "name": "Isla",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k122/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 110,
+      "image_sha256": "98c4a28daeb6e580938437904afbc56bcfb80b2d850eb82fdd75306987933954",
+      "reasons": [
+        "The reading lamp is missing.",
+        "The cooking set is present, but appears to be just a pot and spoon - it's not clear it's a 'set' as requested."
+      ],
+      "fix": "Revise the prompt to explicitly state 'a reading lamp illuminating the tent interior' and 'a complete cooking set with multiple items being used to prepare food'. Also, emphasize the child *using* all three items (lamp, tent, cooking set) in their play."
+    },
+    {
+      "id": "k123",
+      "name": "Ian",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k123/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 528,
+      "tokens_out": 158,
+      "image_sha256": "ef70a61ecb93d349f622ff73c4deeb5b13d515b6ecb1623b1425770d455ef4d7",
+      "reasons": [
+        "The child is using video games *and* roller skates, but the prompt asks for both to be shown. The child is only shown using video games while on roller skates, but not actively *playing* with roller skates (e.g., skating).",
+        "The prompt specifies a 12-year-old child, but the child appears younger."
+      ],
+      "fix": "Revise the prompt to: \"Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 12-year-old child actively playing with Video games *and* roller skates, together with a fluffy white bunny, in a cozy snowy village. Cute, gentle, detailed, no text.\""
+    },
+    {
+      "id": "k124",
+      "name": "Hannah",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k124/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 529,
+      "tokens_out": 126,
+      "image_sha256": "58427d2f91dfd955f6c8d031b1f80efb1ce6a97e8bcfb423df5c92fc0a58258d",
+      "reasons": [
+        "The microscope is present, but not being *used* by the child. The microphone is present but not being used by the child.",
+        "The board game is present, but the child is only touching it, not actively playing."
+      ],
+      "fix": "Revise the prompt to specifically state the child is actively engaged with each item: 'A happy 5-year-old child *playing* with Board games, *singing into* a microphone, and *looking through* a microscope, together with a wise old turtle, in a cozy snowy village.'"
+    },
+    {
+      "id": "k125",
+      "name": "Owen",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k125/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 536,
+      "tokens_out": 117,
+      "image_sha256": "aa665fe02e8d85fa3dfc32b02fd4919490107abc0407e44a07cf690cd33965e0",
+      "reasons": [
+        "The illustration does not show musical instruments or a ballet outfit.",
+        "The child is not actively *playing* with the fabric, just sitting near it."
+      ],
+      "fix": "Revise the prompt to specifically request the child actively playing with musical instruments and wearing/using a ballet outfit. For example: 'A happy 11-year-old child happily playing a violin and wearing a ballet outfit, while also playing with fabric and inside a tent, together with a friendly giant panda, in a starry night garden.'"
+    },
+    {
+      "id": "k126",
+      "name": "Owen",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k126/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 520,
+      "tokens_out": 93,
+      "image_sha256": "20c40b5ecf90e4eb188243e0536b1d4d684c6003146181fc25852da43c7d25cd",
+      "reasons": [
+        "The child appears much younger than 15 years old.",
+        "The prompt specifies 'Books' (plural) but the child is only shown with one book."
+      ],
+      "fix": "Revise the prompt to specify a younger age for the child (e.g., 'a happy child') and to emphasize multiple books are present (e.g., 'happily surrounded by and reading Books')."
+    },
+    {
+      "id": "k127",
+      "name": "Owen",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k127/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 531,
+      "tokens_out": 124,
+      "image_sha256": "3417238ade7a4bca6d2446745bd6aed949a1303aa3789d13a1d33af0c4aa3435",
+      "reasons": [
+        "The star chart and fishing rod are not visible in the illustration.",
+        "The child is only shown using the guitar, not all three gifts."
+      ],
+      "fix": "Revise the prompt to explicitly request the child to be interacting with all three gifts (guitar, star chart, and fishing rod) simultaneously or in a clearly visible arrangement. For example: 'A happy 8-year-old child happily playing with a guitar, looking at a star chart, and holding a fishing rod, together with a fluffy white bunny, in a starry night garden.'"
+    },
+    {
+      "id": "k128",
+      "name": "Owen",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k128/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 532,
+      "tokens_out": 139,
+      "image_sha256": "cdf0ddc7bb94995ca0962de61bb2c96b583a7d5005d20aed85675cb146a619a8",
+      "reasons": [
+        "The illustration shows a guitar and a racing track, but the sewing kit is missing.",
+        "The child is not shown *happily* playing with all three gifts simultaneously, or even clearly interacting with all three."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be interacting with all three gifts (guitar, sewing kit, and racing track) in a visibly happy manner. For example: 'A happy 10-year-old child happily playing with a guitar, working on a sewing kit, and racing toy cars on a track, together with a wise old turtle, in a starry night garden.'"
+    },
+    {
+      "id": "k129",
+      "name": "Yara",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k129/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 538,
+      "tokens_out": 157,
+      "image_sha256": "ada6d1fa2286d0d81c6c99d215c8e8672117b8d8d1c18ee7f0ada679ccb19b61",
+      "reasons": [
+        "The illustration shows a tackle box and crafts, but does not show an astronaut costume or planetarium.",
+        "The child appears younger than 14 years old."
+      ],
+      "fix": "Revise the prompt to explicitly request the inclusion of both an astronaut costume and a planetarium in the scene. Also, specify that the child should appear to be 14 years old. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 14-year-old child happily playing with a tackle box, crafts, astronaut costume, and planetarium, together with a friendly giant panda, in a sunny bamboo forest. Cute, gentle, detailed, no text.'"
+    },
+    {
+      "id": "k130",
+      "name": "Yuki",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k130/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 531,
+      "tokens_out": 53,
+      "image_sha256": "e104efd7b57d58ca2df714fd32f952e7a617453c955b961ed552f3b7c8ac17dc",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief. The child is shown using the tiara, drone (flying above), and cooking set, and there are no visible logos or lettering."
+    },
+    {
+      "id": "k131",
+      "name": "Isla",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k131/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 535,
+      "tokens_out": 147,
+      "image_sha256": "d039cfce64ea473bfc58337f5f0f0bbb68f89a164458e0db8b9ab3954e78bc91",
+      "reasons": [
+        "The fishing guide and drawing supplies are not clearly visible or being used by the child.",
+        "The child is playing *with* the tracks, but not *using* them in a way that demonstrates the gift's purpose (e.g., building a train track)."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively *using* all the gifts: 'A happy 6-year-old child actively building a train track with the tracks, referencing a fishing guide, drawing with the drawing supplies, and surrounded by a bookcase, together with a fluffy white bunny, in a sunny bamboo forest. The child should be engaged with each item.'"
+    },
+    {
+      "id": "k132",
+      "name": "Max",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k132/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "8e6c93318feb2c11814c119f34179172633520c64dfcf16eaaf0e1b65329e9d9",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k133",
+      "name": "Kara",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k133/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 536,
+      "tokens_out": 145,
+      "image_sha256": "ea9bfad99e5bd1658cfaa459ce7ca6ef7ae4af47f263db48e10b700bb5bc58c1",
+      "reasons": [
+        "The child is using a karaoke machine and fishing rod, but the jump rope is missing.",
+        "The child appears much younger than 16 years old."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be actively using *all three* gifts (karaoke machine, fishing guide, and jump rope) and to emphasize the child's age as 16. For example: 'A happy 16-year-old child happily playing with a Karaoke machine, fishing guide, and jump rope, together with a friendly giant panda, in a flower meadow at golden hour. The child should be actively using all three items.'"
+    },
+    {
+      "id": "k134",
+      "name": "Paul",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k134/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 539,
+      "tokens_out": 166,
+      "image_sha256": "0d8bc6a797d523502c675e475b05df10fb3b1957846d6012395e59a8389d434c",
+      "reasons": [
+        "The illustration shows a train set, a fox, and a horse toy, but does not show space toys or puzzles.",
+        "The child is playing with the train set, but it's not clear they are actively using the space toys, puzzles, or horse toys."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be *actively* playing with all the specified toys (train set, space toys, puzzles, and horse toys) simultaneously or in a way that demonstrates interaction with each. For example: 'A happy 9-year-old child happily playing with a Train set, arranging Space toys, working on a Puzzle, and pretending with Horse toys, together with a little red fox, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k135",
+      "name": "Xara",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k135/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 533,
+      "tokens_out": 144,
+      "image_sha256": "b2d0947f5e248f3bd8673fcded78c3514a43cf6e03820dee04d7feaa52811df9",
+      "reasons": [
+        "The gaming console is missing from the illustration.",
+        "The child is wearing the astronaut costume and is on a skateboard, but is not actively *using* either. They are simply present.",
+        "There is a signature/logo in the bottom right corner."
+      ],
+      "fix": "Revise the prompt to explicitly state the child should be actively engaged with all three gifts (astronaut costume, gaming console, and skateboard). For example: 'A happy 9-year-old child actively playing in an astronaut costume, playing a gaming console while balancing on a skateboard...'. Also, add 'no signatures or logos' to the 'Must not show' section."
+    },
+    {
+      "id": "k136",
+      "name": "Ethan",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k136/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 536,
+      "tokens_out": 151,
+      "image_sha256": "d73d02f16398982ec4e911f814bf904974364a362bc076dc423b9e80db0cbe95",
+      "reasons": [
+        "The child is using comic books, but the sewing kit and flying toys are not clearly visible or being used. They are present but very small and don't fulfill the 'using' requirement.",
+        "The child appears much younger than 18 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the use of all three gifts (comic books, sewing kit, and flying toys) and specify the child's age more clearly. For example: 'A happy 18-year-old child actively engaged in playing with comic books, working on a sewing project, and launching flying toys, together with a wise old turtle, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k137",
+      "name": "Tina",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k137/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 522,
+      "tokens_out": 162,
+      "image_sha256": "d6be836c573207e343d7c439e3d1b0b4bbb83b5c9f2ada166ac74fbbb5b698fe",
+      "reasons": [
+        "The prompt specifies the child should be wearing the tiara, but in the image, the panda is wearing it instead.",
+        "The prompt asks for an 11-year-old child, but the children in the image appear younger."
+      ],
+      "fix": "Revise the prompt to explicitly state 'the child is wearing the tiara' and 'the child is 11 years old'. For example: 'Storybook scene: Children's storybook illustration, soft watercolor, warm colors. A happy 11-year-old child happily playing, wearing a tiara, together with a friendly giant panda, in a cozy snowy village. Cute, gentle, detailed, no text. The child is wearing the tiara.'"
+    },
+    {
+      "id": "k138",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k139",
+      "name": "Kara",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k139/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 520,
+      "tokens_out": 130,
+      "image_sha256": "90af01973f1aba5e7c3cb7a28cbffb959b44eb2e9eb61d915823fbc0c87bdd78",
+      "reasons": [
+        "The child is interacting with a bunny, but is not clearly shown using fabric. The prompt specifically requests the child to be *using* fabric.",
+        "The child appears much younger than 17 years old."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively using the fabric, for example, 'A happy 17-year-old child sewing with fabric, together with a fluffy white bunny, in a cozy snowy village.' Also, add 'teenager' or '17 years old' to the prompt to better guide the age of the child."
+    },
+    {
+      "id": "k140",
+      "name": "Owen",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k140/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 528,
+      "tokens_out": 26,
+      "image_sha256": "53e9fe55666143a654d13d401b2311b07c1e995ded592f79e8f13ebb246ee5bb",
+      "reasons": [],
+      "fix": "The image fulfills all requirements of the prompt."
+    },
+    {
+      "id": "k141",
+      "name": "Xara",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k141/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 521,
+      "tokens_out": 26,
+      "image_sha256": "f0a9483e17bde6af53388c7eb91f22c465e97be2ece1f807ec1a22ff07b4172d",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k142",
+      "name": "Tom",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k142/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 535,
+      "tokens_out": 146,
+      "image_sha256": "a96bd7ad96d2c36ac7041cf8dd2e1d1853fad7d3e58c88b686f0d432448107ce",
+      "reasons": [
+        "Books are missing from the scene.",
+        "The child is *near* the gifts, but not actively *using* them in a way that demonstrates play. They are just sitting inside the tent."
+      ],
+      "fix": "Revise the prompt to specifically state the child is actively playing with the train set and model cars *inside* the tent, and add 'Books are scattered around the tent and child' to ensure they are visible. For example: 'A happy 9-year-old child happily playing with a train set and model cars *inside* a tent, with books scattered around, together with a little red fox, in a starry night garden.'"
+    },
+    {
+      "id": "k143",
+      "name": "Uma",
+      "job_id": "aijob-e00mj7jd89kfjcfnpn",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g03/cards/k143/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 537,
+      "tokens_out": 127,
+      "image_sha256": "ca93f01d466128b4d19865bec909ed5ec252c9331aaa2e2e1d68aca925620684",
+      "reasons": [
+        "The fishing guide is not clearly visible.",
+        "The coding kit is not clearly visible.",
+        "The reading lamp is present, but not being *used* by the child.",
+        "The puzzles are present, but not clearly being used by the child."
+      ],
+      "fix": "Revise the prompt to emphasize the child actively *using* each item. Specifically, add 'The child is actively engaged with the reading lamp, coding kit, puzzles, and fishing guide - perhaps reading with the lamp, building with the kit, solving a puzzle, and looking at the fishing guide.'"
+    },
+    {
+      "id": "k144",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k145",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k146",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k147",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k148",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k149",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k150",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k151",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k152",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k153",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k154",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k155",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k156",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k157",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k158",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k159",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k160",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k161",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k162",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k163",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k164",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k165",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k166",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k167",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k168",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k169",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k170",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k171",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k172",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k173",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k174",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k175",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k176",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k177",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k178",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k179",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k180",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k181",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k182",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k183",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k184",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k185",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k186",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k187",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k188",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k189",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k190",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k191",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k192",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k193",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k194",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k195",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k196",
+      "verdict": "UNPARSEABLE",
+      "tokens_in": 0,
+      "tokens_out": 0
+    },
+    {
+      "id": "k197",
+      "name": "Tom",
+      "job_id": "aijob-e00rp6yf03mca01952",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k197/illustration.png",
+      "verdict": "PASS",
+      "tokens_in": 523,
+      "tokens_out": 26,
+      "image_sha256": "93f242a58fdcee7ec6f2400e530365b5bc4bf2613c0a610eb74c29ae0d790311",
+      "reasons": [],
+      "fix": "The illustration fulfills all requirements of the brief."
+    },
+    {
+      "id": "k198",
+      "name": "Iris",
+      "job_id": "aijob-e00rp6yf03mca01952",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k198/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 533,
+      "tokens_out": 252,
+      "image_sha256": "93b3dfb8149844017d61b8811deb8976597ec181ece0579f8a3b94234b818bcd",
+      "reasons": [
+        "The child is wearing a dress, but it doesn't clearly resemble a 'Princess dress' as specified in the prompt. It's a simple dress.",
+        "The 'Camping gear' is present, but minimal - just a tent and a bag. More camping gear should be visible to fulfill the prompt's requirement of the child *playing with* it.",
+        "The 'tools' are present, but it's unclear if the child is actively *playing with* them, just holding one."
+      ],
+      "fix": "Revise the prompt to be more specific about the princess dress (e.g., 'a full princess dress with a crown') and camping gear (e.g., 'a tent, a lantern, a backpack, and a map'). Also, emphasize the child actively engaging with all three gift types - the princess dress, tools, and camping gear - in a playful manner. For example: 'A 9-year-old child happily playing dress-up in a full princess dress with a crown, using tools to fix a small tent, and packing camping gear into a backpack, together with a little red fox, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k199",
+      "name": "Frank",
+      "job_id": "aijob-e00rp6yf03mca01952",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k199/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 528,
+      "tokens_out": 181,
+      "image_sha256": "f383f3196aba0067d9ff76fbd06ddc62bd307340fa4a6184480aaab44bf38904",
+      "reasons": [
+        "The child appears much younger than 16 years old.",
+        "The child is playing *with* the Lego set, but not actively *using* it in a building/creative way. It looks more like they are arranging it.",
+        "The easel is present, but there's no indication of active use - no brush in hand, no painting in progress."
+      ],
+      "fix": "Revise the prompt to emphasize the child's age (e.g., 'a 16-year-old with a youthful appearance') and their active engagement with both the Lego set (building something) and the easel (painting). For example: 'A happy 16-year-old child is actively building a Lego creation and painting on an easel, together with a fluffy white bunny, in a flower meadow at golden hour.'"
+    },
+    {
+      "id": "k200",
+      "name": "Bella",
+      "job_id": "aijob-e00rp6yf03mca01952",
+      "key": "runs/03-batch-media-generation-at-scale/hw3-panda-200/g04/cards/k200/illustration.png",
+      "verdict": "RETRY",
+      "tokens_in": 542,
+      "tokens_out": 144,
+      "image_sha256": "32dc687f627fc4e77181da75c6a9451bf25f6b446c2a4955ab862bfd88f9d0cc",
+      "reasons": [
+        "The illustration does not show Superhero action figures or a 3D printer.",
+        "The child appears much younger than 18 years old.",
+        "The star chart is present, but it's a small, floating image and doesn't show the child actively *using* it."
+      ],
+      "fix": "Revise the prompt to explicitly state the child is interacting with the Superhero action figures and 3D printer. Specify the child's age more clearly (e.g., 'a young adult, around 18 years old'). Emphasize the child actively studying or using the star chart, not just having it present in the scene."
+    }
+  ]
+}
